@@ -32,7 +32,11 @@ which shows the card in that language.
 1. Open `x.com/<company>/status/<id>`. Chrome may open on the owner's personal account. Switch from the
    account button at the bottom left, every session.
 2. Like the post, type the reply in the reply box, wait for the link card, then click Reply.
-3. Check that the reply shows in the thread. Scrapers like fxtwitter can be slow to update the reply count.
+3. Like the post from the owner's personal account too: switch accounts, like it, then switch back.
+4. Check that the reply shows in the thread. Scrapers like fxtwitter can be slow to update the reply count.
+5. **Check the likes on `x.com/<company>/status/<id>/likes`, opened as the company account.** Only the
+   author can see that list, and both accounts must be on it. Don't trust the heart or the count: after an account switch they
+   show the previous account's state, and they can take minutes to update.
 
 ## 4. LinkedIn (company page)
 
