@@ -212,7 +212,8 @@ Write each short's beats in `edit/shorts/<id>.html` (kinetic: `kinetic-beats.exa
   per short), and check the dates against the clips table before and after. LinkedIn goes to the Recoup
   company page (`sub_account_id` = its organization URN), with the short's cover as `cover_url`. The owner
   adds the X link reply, the LinkedIn first comment and @-tags, the Instagram Collab invite, and the YouTube
-  Short's related video (the full episode; Studio only, see section 6). List all four in the hand-off.
+  Short's related video (the full episode; Studio only, see section 6). List all four in the hand-off. The
+  agent can do every step except the Collab invite in Chrome once the owner says go: `references/podcast-shorts-post-steps.md`.
 
 ## 6. What the Recoup YouTube connector can't do (Studio steps)
 

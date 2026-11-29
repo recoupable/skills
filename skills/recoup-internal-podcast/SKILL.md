@@ -23,6 +23,7 @@ charges for builds (`references/podcast-packaging.md`).
 | 3. Packaging | `references/podcast-packaging.md`, episode steps 13 and 15 | Owner approves title, description and both covers; the guest approves their cover photo |
 | 4. Publish | `references/podcast-episode.md` steps 14 and 16 (episode page) | Owner makes the Publish or Schedule click; every field re-read from the platform; the episode page merges after the release minute |
 | 5. Shorts | `references/podcast-shorts.md` | Clips table approved, then one prototype short (kinetic by default; three directions when the look changes), then the rest; each passes the QC ladder (section 4) |
+| 5b. Post-live steps | `references/podcast-shorts-post-steps.md` | Owner says go for the named clips; each step checked on the live post |
 | 6. Hand back | `references/podcast-episode.md` step 18 | Sales sends the live links |
 
 **Where it runs:** read `~/.config/recoup/podcast-sandbox.json` before post-production. `"default": "sandbox"`
@@ -59,3 +60,4 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 - `references/podcast-packaging.md` — premium episode copy (title shape, description, cold open, back catalog), the cover spec, guest photo sourcing, Spotify for Creators edits
 - `references/podcast-sandbox.md` — the optional Vercel Sandbox path: which operators use it, what stays local, one-time setup, media upload, build/run jobs, gotchas
 - `references/podcast-shorts.md` — vertical shorts: the clips table gate (triple hook, title truth, re-running old shorts), the kinetic format with a worked example (hybrid fallback), beat design and phone-width captures, Sandbox render and the QC ladder, per-platform captions and UTMs
+- `references/podcast-shorts-post-steps.md` — after each short goes live: the X reply and like, LinkedIn tags, first comment and like as the company page, the YouTube related video (the active channel must own the Short), shorts the guest's team posts, the run log
