@@ -47,7 +47,8 @@ which shows the card in that language.
    the text first**, so the offsets for the earlier name don't move. Check that both names are bold, then Save.
 2. **Switch identity**: click the avatar next to the like button, choose the company page, then Save. The box
    should read "Comment as <company>".
-3. Like the post.
+3. Like the post as the company page, then like it as the owner's personal profile too (the identity switcher's
+   default). Check the post's reactions list (or the "reacted with" labels) names both accounts.
 4. **Post the first comment from the browser, never through the API**, because a comment posted through the
    API shows no preview image. Type line 1 followed by a space, wait for the preview card *with its image* (if it
    has none, delete the link and type it again), press End, then shift+Enter, type line 2 and click Comment.
