@@ -335,6 +335,9 @@ Rules:
 
 1. **Make the guest ask specific.** Name the kinds of people, tied to the guest's own point on
    the episode. "Any recommendations?" gets a polite "I'll think about it" and no names.
+   Check the podcast leads file first: when it holds a warm path through this guest, ask for that
+   person (or company) by name. When the guest's network has no path to catalog rights holders,
+   keep the kinds-of-people ask rather than naming weak names. A client guest gets no ask.
 2. **Only real things.** A number (views across the clips, a tagged visit count) goes in only
    if it was pulled that day, with the pull time on the page; a reshare or post is acknowledged only if it happened.
    Otherwise leave both out rather than estimating.
@@ -343,13 +346,24 @@ Rules:
 4. **Same send path and checklist as every guest email:** threaded reply, no body sign-off,
    no stock close, unslop with the self-audit, review copy in the operator's inbox, exact
    draft approved, approval quote in the sent record.
-5. **Close out:** log it in the guest's email record; every name they send becomes a lead with
-   `lead_source = Podcast` and "referred by <guest>" in the first invite's hook research.
+5. **Late is still sent.** If the day passed, open with one line owning it ("Sorry this is two
+   weeks late."), then total views and the top clip with its count, and pull fresh numbers that day.
+6. **Clips folder and Gmail threads.** Upload the clips with the `gws` CLI (the Drive connector
+   can't take 10 MB+ files), then share the folder. When the guest thread lives in a personal Gmail
+   account Resend can't thread from, create a Gmail draft as a reply; the operator attaches what the
+   connector couldn't and sends. Verify the saved draft in RAW format (other formats omit attachments):
+   recipients, CC, each attachment matches the local file, and links are direct, not
+   `google.com/url?q=` redirects.
+7. **Close out:** sent record (times converted from UTC), the guest's email log row, the episode
+   README "Run closed"; a day's batch of wrap-ups ships as one Business PR. Every name they send
+   becomes a lead with `lead_source = Podcast` and "referred by <guest>" in the first invite's hook research.
 
 **Wrap-up vs. day-7.** The shorts run one a day for seven days, so the wrap-up and the day-7
 build email can fall on the same day. Don't send two emails in one day. Send the wrap-up
 first; send the day-7 build email only if the call surfaced a real build, and a few days later
 in its own thread. A guest who is not a build lead (a consultant, a peer) gets the wrap-up only.
+No service pitch inside the wrap-up itself, and confirm each build email with the operator first;
+an existing client's next build goes through their client scope, not this email.
 
 ### The day-7 follow-up
 
