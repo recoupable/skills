@@ -40,7 +40,9 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 - **Booking and joining the recording is the guest's consent;** a guest who withdraws before publication is not published. The sales guest pipeline owns the guest side.
 - **Every stage is shown to the owner and approved before the next one.** Record each decision with who and
   when in the episode's `edit/ANALYSIS.md`; never re-ask an approved decision.
-- **Nothing goes public without the owner's explicit go-ahead,** and the owner makes the final click.
+- **Nothing goes public without the owner's explicit go-ahead,** and the owner makes the final click. One
+  exception: the post-live steps in `references/podcast-shorts-post-steps.md` (reply, comment, tags, likes,
+  related video), which the agent clicks once the owner names the clips.
 - **Run scripts from a skills worktree of your own** on `origin/main`; parallel sessions switch or delete
   shared checkouts mid-render.
 - **Sandbox default means sandbox only.** With `"default": "sandbox"`, never run `cut.py`, `build.py`,
