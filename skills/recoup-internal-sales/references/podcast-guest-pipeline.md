@@ -95,8 +95,9 @@ Silence after 5 business days gets one nudge, sent as a reply in the invite's th
   the source. Pick the small press release over their own partner's announcement, which
   they already know. Never open with "following up", "bumping this", "in case it got
   buried" or "one more angle"; those read as a pitch.
-- **State the contrast flat.** One plain sentence on how their own deal differs ("With
-  <buyer> you kept a JV to keep signing."), then the question. No connective framing
+- **State the contrast flat.** When they have a comparable deal of their own, one plain
+  sentence on how it differs ("With <buyer> you kept a JV to keep signing."), then the
+  question. Without one, tie the news to the thing they said in the invite's hook. No connective framing
   ("You went the other way", "That difference is").
 - **Link one reference episode** if the invite didn't: a past episode in their language or
   on a close topic, `utm_medium=nudge`. Open it before the review copy.
