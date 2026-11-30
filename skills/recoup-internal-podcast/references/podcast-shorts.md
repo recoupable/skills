@@ -201,7 +201,8 @@ Write each short's beats in `edit/shorts/<id>.html` (kinetic: `kinetic-beats.exa
   - Instagram: "Full episode: link in bio" (check the bio link first), 3-5 topical hashtags.
   - X: <= ~240 chars, link in a reply.
   - LinkedIn: tag the guest and their company, link in the first comment, one question on some days.
-- **UTM**: `utm_source=<platform>&utm_medium=social&utm_campaign=<YYYY-MM>&utm_content=<guest-slug>&utm_term=<s1..s7|launch>`.
+- **UTM**: `utm_source=<platform>&utm_medium=social&utm_campaign=<YYYY-MM>&utm_content=<guest-slug>&utm_term=<s1..s7|launch>`;
+  an episode released in two languages prefixes the language (`en3`, `es3`) so the runs stay apart.
   1:1 sends to individuals use `utm_medium=episode-share&utm_content=<person-slug>`.
 - **Clips folder for the guest's team**: the final files in a view-only Drive folder linked from the
   live-links email (sharing is set to "anyone with the link" on send day). Check the uploads by file size.

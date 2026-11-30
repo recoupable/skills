@@ -10,8 +10,8 @@ named clips ("do ES s4 and EN s5").
 ## 1. Confirm the posts are live
 
 Read the post ids from the clip's `publish/sN/schedule-results*.json`, written when the clip was scheduled
-(one key per platform, `ig` / `x` / `yt` / `li`, each with the `POST /api/posts` response's `id`, `status` and
-`publish_at`). Check each with `GET https://api.recoupable.dev/api/posts/{id}?account_id=<publishing account>`
+(one key per platform, `ig` / `x` / `yt` / `li`, each with the `id` and `status` from `POST /api/posts`
+and the requested `publish_at`). Check each with `GET https://api.recoupable.dev/api/posts/{id}?account_id=<publishing account>`
 (`x-api-key`). Skip `cancelled` rows (replaced posts, or platforms §6 handed to the guest's team). Every
 other platform must say `posted` with `text_verified: true`; the response carries the live URL (X status, LinkedIn `ugcPost` URN, YouTube
 watch id, Instagram reel). A clip still `scheduled` is not touched.
