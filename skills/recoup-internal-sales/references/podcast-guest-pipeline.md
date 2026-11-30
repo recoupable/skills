@@ -86,10 +86,25 @@ Checklist before any review copy leaves (each one was a real defect on 2026-09-2
 
 ### Nudges
 
-Silence after 5 business days gets one nudge with a new angle (a second thing they said),
-sent as a reply in the invite's thread (`In-Reply-To` and `References` set to the invite's
-Message-ID, subject `Re: <invite subject>`). Same checklist: no sign-off, no stock close,
-source linked, unslop across the batch. Second nudge at +10, `Lost` at three touches.
+Silence after 5 business days gets one nudge, sent as a reply in the invite's thread
+(`In-Reply-To` and `References` set to the invite's Message-ID, subject
+`Re: <invite subject>`). Second nudge at +10, `Lost` at three touches.
+
+- **Lead with value, not the follow-up.** Open on a dated news item they likely missed that
+  bears on the interview question: a comparable deal, ruling or filing, linked and read at
+  the source. Pick the small press release over their own partner's announcement, which
+  they already know. Never open with "following up", "bumping this", "in case it got
+  buried" or "one more angle"; those read as a pitch.
+- **State the contrast flat.** When they have a comparable deal of their own, one plain
+  sentence on how it differs ("With <buyer> you kept a JV to keep signing."), then the
+  question. Without one, tie the news to the thing they said in the invite's hook. No connective framing
+  ("You went the other way", "That difference is").
+- **Link one reference episode** if the invite didn't: a past episode in their language or
+  on a close topic, `utm_medium=nudge`. Open it before the review copy.
+- **Close with a plain time ask**, e.g. "What's your availability?". Still no booking link.
+- **Re-run checklist items 2 to 5 on the draft before the review copy**: no sign-off, no
+  stock close ("Up for it?", "Still open to it?"), the full unslop self-audit, every link
+  opened.
 Nudges drafted and never sent are the common failure: check for them at the start of
 every run.
 

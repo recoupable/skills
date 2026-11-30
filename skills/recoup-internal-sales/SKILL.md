@@ -289,7 +289,8 @@ Fields: `stage`, `buyer_or_referrer` (Buyer / Referrer / Unknown), `project_type
 
 - **Flagged for follow-up:** any entry whose note / next-step says to circle back.
 - **Signal → action:**
-  - Non-responder, < 3 touches → draft the next nudge (new angle, not a resend).
+  - Non-responder, < 3 touches → draft the next nudge (new angle, not a resend; podcast
+    guests lead with news they likely missed, see `references/podcast-guest-pipeline.md`).
   - Non-responder, ≥ 3 touches over ~2 weeks → move to **Lost** with
     `lost_reason = No response` so the board stays honest.
   - Replied / booked → advance the stage and set the next step.
