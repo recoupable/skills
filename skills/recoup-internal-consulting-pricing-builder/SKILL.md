@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-pricing-builder
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Build three-tier pricing for a deal. Use when scoping investment — \"build pricing\", \"what should I charge\", \"put together options\", or during proposal drafting. Applies the 5-10x anchor and a payment structure."
+description: "Price a client engagement with three options and payment terms. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Pricing Builder

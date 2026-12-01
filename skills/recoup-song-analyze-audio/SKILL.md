@@ -1,6 +1,6 @@
 ---
 name: recoup-song-analyze-audio
-description: Understand a song attached to the conversation or supplied as an audio link using Recoup's audio model — BPM/key/genre/mood, lyrics, or mix feedback. Use for "analyze this song", "analyze this attachment", "what key/BPM/genre is this", "tag this track", "transcribe the lyrics", or "critique the mix". Prefer the user's chat attachment; do not ask them to host audio or create a URL. To find the clip-worthy moment use recoup-song-find-hook; for placement materials use recoup-song-placement-pitch.
+description: "Analyze a supplied recording for tempo, key, mood, lyrics or mix."
 ---
 
 # Recoup Song — Analyze Audio

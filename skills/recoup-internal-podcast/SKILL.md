@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-podcast
-description: 'INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal". Never use for customer-facing or artist requests. The Recoup Podcast episode, from the studio to the shorts: recording prep (the day-before camera test, what not to run during the take), post-production from the raw Restream files to an edited news-desk episode (transcripts, cut list, chapter graphics, cold open and intro, enhanced audio, assembly, captions), packaging (title, description, covers, guest photo), publishing on Spotify and YouTube, and one vertical short a day from release. Use for "edit the podcast episode", "produce <guest>''s episode from the raw files", "render the chapters", "make the podcast thumbnail", "publish the podcast to Spotify and YouTube", "cut the shorts", "prep tomorrow''s recording". Guest invites, nudges, booking, consent and the guest emails are recoup-internal-sales; deciding what our social accounts post today is recoup-internal-marketing.'
+description: "Produce podcast episodes and shorts from recording through distribution. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Internal — Podcast

@@ -1,16 +1,6 @@
 ---
 name: recoup-internal-sales
-description: >-
-  INTERNAL Recoup staff sales workflow; invoke only for requests explicitly naming
-  recoup-internal. Run the daily sales sweep across Stripe, Privy, valuations,
-  both Attio funnels, credits, tasks, chats, and email history. Research and
-  prioritize customers and cold prospects, maintain CRM follow-ups, and prepare
-  outreach and meeting materials. Every email requires the user's explicit
-  approval of the exact reviewed draft before sending. Use for sales sweeps,
-  pipeline follow-up, cold outreach and podcast guest invites and nudges, new-lead
-  research, and qualified-call prep.
-  Requires Recoup API, Attio, Stripe, Privy and Supabase access; Exa for cold research.
-  Never use for customer-facing or artist requests.
+description: "Run the sales sweep, qualify leads and draft outreach for explicit approval. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Sales Sweep

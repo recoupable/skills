@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-organize-publishing
-description: "Organize supplied composition lists, split sheets, publisher agreements and registration exports into a writer/publisher repertoire with linked recordings, recorded shares, registration status and administration details. Use for \"organize my publishing\", \"list my compositions and registrations\", or \"build my publishing repertoire inventory\". Flags gaps while building that inventory; a condition assessment of existing catalog evidence belongs to catalog audit; does not register works, claim royalties or estimate recoverable money."
+description: "Organize composition splits, publisher shares, registrations and linked recordings."
 ---
 
 # Organize my publishing

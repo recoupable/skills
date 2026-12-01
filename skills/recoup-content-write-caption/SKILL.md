@@ -1,6 +1,6 @@
 ---
 name: recoup-content-write-caption
-description: Write social captions in an artist's own voice — diarized from their context and past posts, checked against an anti-slop fingerprint. Use for "write a caption for [artist]", "post copy", or "what should they post". Stops at the text; never posts. To make the visual it goes with, use recoup-content-make-graphics or recoup-content-make-video.
+description: "Draft social captions in an artist’s voice using past posts. Text only. No publishing."
 ---
 
 # Recoup Content — Write Caption

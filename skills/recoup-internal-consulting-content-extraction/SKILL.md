@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-content-extraction
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Extract reusable content, insights, and knowledge-base entries from a call transcript or meeting note. Use whenever a new transcript lands in content/01-raw/ or a client's meetings/ folder, after any client/sales call, or when the user says \"extract content\", \"mine this call\", \"turn this into posts/insights\". Powers the content flywheel (\"never answer the same question twice\")."
+description: "Extract reusable insights and content ideas from transcripts or meeting notes. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Content Extraction

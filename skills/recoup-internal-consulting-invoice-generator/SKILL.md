@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-invoice-generator
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Produce an invoice per the selected payment structure. Use on \"send an invoice\", \"bill the client\", at a milestone, or on a retainer cycle."
+description: "Generate a client invoice from the agreed milestone, retainer or payment terms. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Invoice Generator

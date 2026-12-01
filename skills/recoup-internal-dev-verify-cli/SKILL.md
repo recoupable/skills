@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-dev-verify-cli
-description: Verify the compiled Recoup CLI through its actual commands and a loopback API fixture. Use for recoup-internal requests to check CLI command discovery, account output, credential failures, or HTTP error handling before a release.
+description: "Verify compiled Recoup CLI commands and error behavior against a local fixture. Staff only. Requires recoup-internal."
 ---
 
 # Verify Recoup CLI behavior

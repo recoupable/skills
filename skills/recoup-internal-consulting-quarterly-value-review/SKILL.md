@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-quarterly-value-review
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Build a Quarterly Value Review for a client — the connective tissue between delivery, renewals, and proof. Use quarterly per client, \"build the QBR for {client}\", \"value review\". Good scheduled-task candidate."
+description: "Build a quarterly client value review for renewals and proof. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Quarterly Value Review

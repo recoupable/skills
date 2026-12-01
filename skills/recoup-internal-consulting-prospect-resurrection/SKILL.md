@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-prospect-resurrection
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Revive cold/dormant prospects from historical meeting data. Use on \"who's gone cold\", \"resurrect dead deals\", \"mine my old prospects\", quarterly pipeline reviews, or when pipeline is thin. Turns past conversations into ranked, grounded re-engagement."
+description: "Rank dormant prospects for re-engagement using historical meetings. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Prospect Resurrection

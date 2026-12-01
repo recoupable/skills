@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-email-atomizer
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Fan one source insight into several scheduled, segment-routed email touches (trend-jack, proof, insight, build-in-public, 1:1 nudge) staged as drafts, never one-offs. Use after a call/extraction, on \"turn this into emails\", \"atomize for email\", \"what should I send the list\", or when a notable industry event lands. Powers the top-of-funnel email engine."
+description: "Turn one insight into a sequence of segmented email drafts. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Email Atomizer

@@ -1,6 +1,6 @@
 ---
 name: recoup-roster-list-artists
-description: See who's on your roster — answers "what artists do I have" by walking the workspace and falling back to your live account when the filesystem is empty. Use for "what artists do I have", "list my roster", "who's on my roster", or "what's in this sandbox". To add a new artist use recoup-roster-add-artist; to work inside one artist's files use recoup-roster-manage-artist.
+description: "List artists on the current roster."
 ---
 
 # Recoup — List Artists

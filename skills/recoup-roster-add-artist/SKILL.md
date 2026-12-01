@@ -1,6 +1,6 @@
 ---
 name: recoup-roster-add-artist
-description: Add or attach an artist to your roster and enrich them — verify Spotify identity, resolve the artist in the requested workspace, then research, catalog, socials and knowledge base. Supports deliberate manual onboarding when Spotify identity is unavailable. Use for "create/add/onboard an artist", "set up [artist]", "we just signed [artist]", or "new signing". To see your roster use recoup-roster-list-artists; to work inside an existing artist's files use recoup-roster-manage-artist.
+description: "Verify an artist’s identity, attach them to the roster and enrich records."
 ---
 
 # Recoup — Add Artist

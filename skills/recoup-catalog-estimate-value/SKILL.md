@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-estimate-value
-description: Estimate a catalog, album, or song's value from public streaming data alone — no seller files or data room required. Use for "what's this catalog worth from public data", "ballpark this catalog", or "estimate the value of [album/song]". Wider error bars than a seller-file valuation; states its assumptions. For full diligence on a real data room use recoup-catalog-review-deal.
+description: "Ballpark song or catalog value from public streaming data when seller statements are unavailable."
 ---
 
 # Recoup Catalog — Estimate Value

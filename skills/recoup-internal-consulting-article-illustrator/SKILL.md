@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-article-illustrator
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Create bold article thumbnails with contrasting text and illustration, plus simple white-background inline figures, including flow, comparison, cycle, stack, hub and framework diagrams. Uses Higgsfield artwork with editable DM Sans text and approved Recoup colors."
+description: "Create bold article thumbnails and explanatory diagrams with editable text. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Article Illustrator

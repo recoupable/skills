@@ -1,6 +1,6 @@
 ---
 name: recoup-release-plan-rollout
-description: 'Plan and run a music release end to end — scaffold the workspace, write the creative brief, build the dated rollout schedule, produce the master RELEASE.md + DSP pitch + one-sheet, target playlists, and arm monitoring. Use for "start/plan a release", "take [title] start to finish", "creative brief", "rollout schedule", or "RELEASE.md / DSP pitch / one-sheet". Modes: plan (default, full workflow), brief, campaign, doc. Everything lands in releases/{artist}/{release}/. To confirm the drop afterward use recoup-release-track-drop.'
+description: "Plan and run a music release from creative brief through rollout."
 ---
 
 # Recoup Release — Plan Rollout

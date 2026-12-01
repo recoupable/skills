@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-board
-description: INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal" (e.g. "recoup-internal post this PR to the board"). Never use for customer-facing or artist requests. Share issues and PRs with the team on Recoup's Vercel Board (board.recoupable.dev) in the house format — one `code-review` thread per goal, mirroring Slack #code-review — with the issue as a task there and each PR-matrix row as a task in `tasks`, and keep both current as PRs open, verify and merge. Use when asked to "post this to the board", "post this PR to code-review", "update the code-review thread", "tell the team on the board", or "what's on the board".
+description: "Share a GitHub issue or PR on Recoup’s Vercel Board. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Board: share work with the team

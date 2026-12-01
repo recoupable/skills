@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-ip-register-updater
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Log new frameworks, methodologies, or OSS tools to the IP register. Use when you build something reusable, \"update the IP register\", or before signing a new deal."
+description: "Record new frameworks, reusable methods or software in the IP register. Staff only. Requires recoup-internal."
 ---
 
 # Consulting IP Register Updater

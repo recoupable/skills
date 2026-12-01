@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-pmf-finder
-description: "Find and test product-market fit through buyer pull, paid demand, retention, and repeatable outcomes. Use for recoup-internal requests to run pmf-finder, test a PULL anecdote or hypothesis, diagnose weak demand, or choose the next PMF experiment."
+description: "Test product-market fit through paid demand, retention and repeatable outcomes. Staff only. Requires recoup-internal."
 ---
 
 # PMF Finder

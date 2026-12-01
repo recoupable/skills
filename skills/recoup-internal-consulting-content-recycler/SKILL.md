@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-content-recycler
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Squeeze every published winner — repost proven posts with a fresh hook, re-share your own winners with added context, and fan one outlier post into multiple new formats. Use on \"what should I repost\", \"recycle my winners\", \"this post popped, what now\", \"turn this outlier into more posts\", \"wring the towel\", after an engagement pull shows a post outperforming baseline, or on the Friday review's recycle step. Reads published bundles + engagement data; stages new drafts; never auto-posts."
+description: "Adapt a proven post into fresh hooks, reposts or new formats. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Content Recycler

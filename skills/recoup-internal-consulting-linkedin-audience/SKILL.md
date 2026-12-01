@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-audience
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Turn LinkedIn engagement into leads. Use on \"who engaged with my post\", \"pull LinkedIn leads\", \"find warm leads from LinkedIn\", or after a post gets traction. Pulls reactors/commenters via Apify and cross-references Attio to surface engaged-but-not-in-CRM outreach candidates."
+description: "Find warm prospects among LinkedIn reactors and commenters missing from CRM. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Audience

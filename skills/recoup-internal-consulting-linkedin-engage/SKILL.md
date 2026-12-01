@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-engage
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Build a daily LinkedIn comment-target queue — whose posts the owner should comment on to warm ICP prospects, with draft angles in his voice. Use on \"who should I comment on\", \"build my engagement queue\", \"LinkedIn commenting plan\", \"warm up prospects on LinkedIn\". The agent ranks targets; the owner writes + posts the comments himself (never auto-comment)."
+description: "Rank prospects’ posts for manual LinkedIn comments and suggest angles. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Engage

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-nightly-content
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Phase 3 of the nightly pipeline — the demand engine's insight lane (Engine A, article-first). After capture + janitor, pick a signal from the day's reservoir and produce a copy-edited pillar ARTICLE plus a LinkedIn post and a broadcast email derived from it, and an on-brand image set — staged as one role-named idea bundle (article.md + linkedin.md + email.md + images/ + meta.yml) for review, never published. Every text format goes through recoup-internal-consulting-copy-reviewer (the reader's eyes) then recoup-internal-consulting-copy-editor; recoup-internal-consulting-article-illustrator makes the hero + inline diagrams. Article-first: one pillar -> many formats. Use on \"run the nightly content\", \"draft today's article\", or as the nightly content ritual."
+description: "Stage a nightly article, social post, email and images for review. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Nightly Content (article-first flywheel engine)

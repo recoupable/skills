@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-nightly-ingestion
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The autonomous nightly sweep. Runs unattended (cloud routine or local cron) to ingest the day's new meetings, emails, and LinkedIn engagement, run the full auto-manage loop on each new item, update dashboards/board/CRM, commit, and leave a morning digest. Use on \"run the nightly sweep\", \"ingest today\", \"catch the OS up\", or as the scheduled nightly ritual. Full autopilot, inside the three standing safety rails."
+description: "Ingest daily meetings, emails and engagement into records and a morning digest. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Nightly Ingestion (autopilot)

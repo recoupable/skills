@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-enablement-offer
-description: "INTERNAL — recoup-internal consulting: Turn a discovery meeting into a paid AI-enablement entry offer. Use for a post-discovery training offer, an enablement-first alternative to a stalled audit, or the resulting opportunity-map review and optional build handoff. Not generic proposal writing, call qualification, or pricing alone."
+description: "Turn a discovery call into a paid AI training offer. Staff only. Requires recoup-internal."
 ---
 
 # Post-Discovery Enablement Offer

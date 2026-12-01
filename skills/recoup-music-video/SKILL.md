@@ -1,6 +1,6 @@
 ---
 name: recoup-music-video
-description: Make a narrative music video using the Small Room workflow — approved song, story bible, scene audit, character audition, props, location plates, shot list, reviewed stills and end frames, motion, and verified edit. Use for "make a music video", "turn this song into a film", or "follow the Small Room workflow". Reuse approved audio; stops at the asset unless publishing is requested.
+description: "Produce a narrative music video from approved song, storyboard and reviewed shots."
 ---
 
 # Music video — the Small Room workflow

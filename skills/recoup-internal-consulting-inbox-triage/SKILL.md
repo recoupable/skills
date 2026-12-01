@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-inbox-triage
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Turn the inbox into a prioritized \"what you owe people\" digest across active deals. Use on \"what emails need a reply\", \"triage my inbox\", \"what am I behind on\", or as a daily/weekly ritual. Reads Gmail, classifies by who owes the next step, and ties each thread to its deal."
+description: "Prioritize unanswered deal emails and identify who owes each next step. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Inbox Triage

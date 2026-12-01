@@ -1,6 +1,6 @@
 ---
 name: recoup-song-find-hook
-description: Find the most clip-worthy 5–15 seconds of a song to lead short-form content with — the moment where energy, a section change, and a quotable line coincide. Use for "find the hook", "best 15 seconds to clip", "what to clip", or "where's the drop". Requires a public audio URL. Hand the timestamps to recoup-content-make-video to build the clip.
+description: "Identify the strongest 5–15 seconds of a song for short-form clips."
 ---
 
 # Recoup Song — Find Hook

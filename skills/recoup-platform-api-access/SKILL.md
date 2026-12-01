@@ -1,6 +1,6 @@
 ---
 name: recoup-platform-api-access
-description: Call the Recoup API and external connectors directly — fetch any platform resource (artists, socials, organizations, research, documents) and run connector actions (Google Docs/Sheets/Drive edits, Gmail, TikTok, Instagram). Use whenever you need raw Recoup data, a platform resource, to write curl against api.recoupable.dev, or to read/write something outside Recoup like a Google Doc URL or a spreadsheet. The plumbing every other skill rides on. To onboard or operate on an artist use the recoup-roster-* skills; for first-run connection use recoup-platform-connect-account.
+description: "Fetch Recoup platform data via API or use connected external services such as Sheets, Gmail or TikTok."
 ---
 
 # Recoup — API Access

@@ -1,11 +1,6 @@
 ---
 name: recoup-internal-content-normalize-text
-description: >-
-  INTERNAL — Use only when the request explicitly includes recoup-internal.
-  Audit, generate, or rewrite batches of AI-generated dashboard cards, feed
-  headlines, session titles, notifications, and row summaries for fast scanning.
-  Establish a shared text pattern without changing the underlying facts.
-  Not for standalone marketing copy, visual-layout redesign, or publishing.
+description: "Rewrite batches of dashboard cards and headlines for consistent copy. Staff only. Requires recoup-internal."
 ---
 
 # Normalize Text Collections

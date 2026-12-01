@@ -1,6 +1,6 @@
 ---
 name: ui-design-vocabulary
-description: Translate vague UI feedback, screenshots, and interaction ideas into precise design vocabulary and actionable AI prompts. Use when someone asks what a UI pattern is called, wants to describe an animation, says an interface feels cramped or unpolished, or needs a clearer visual design brief. Covers typography, color, icons, layout, components, motion, accessibility, and interface copy. This is a vocabulary and specification tool, not an automatic redesign or implementation request.
+description: "Translate UI feedback and screenshots into precise design terms and prompts."
 ---
 
 # UI design vocabulary

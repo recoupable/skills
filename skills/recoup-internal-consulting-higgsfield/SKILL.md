@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-higgsfield
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Generate AI media for content by driving the Higgsfield CLI — photoreal or cinematic IMAGES, AI VIDEO / b-roll, branded PRODUCT shots, a face-consistent AI CHARACTER/avatar (\"Soul\"), and AI VOICEOVERS. Use on \"generate an image/photo/video with Higgsfield\", \"make a photorealistic / cinematic / AI-generated visual\", \"AI b-roll\", \"product photoshoot\", \"make an AI avatar / a recurring character\", \"AI voiceover\", or whenever content needs *generated pixels* that can't be drawn in HTML/CSS. NOT for typographic/designed stills (quote cards, frameworks, stat cards, carousels, thumbnails, OG images) → use recoup-internal-consulting-graphics; NOT for HTML-rendered/deterministic video (explainers, captions, motion-type, slideshows) → use recoup-internal-consulting-hyperframes-video. Bills credits (paid) — always preview cost first."
+description: "Generate images, video, recurring characters and voiceovers with Higgsfield. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Higgsfield

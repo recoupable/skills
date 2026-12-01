@@ -1,13 +1,6 @@
 ---
 name: recoup-internal-eval-skill-benchmark
-description: >-
-  INTERNAL — Recoup staff tooling. Invoke only when the request includes
-  "recoup-internal". Benchmark a plugin, skill pack, or skills folder against
-  current design practices. Use for "is this skill pack good?", "benchmark this
-  plugin", "rate my skills folder", or questions about combining or splitting
-  skills. Measures the catalog, tests, routing, hooks, and overlap, then grades
-  the pack on a 15-dimension scorecard and prioritizes improvements. For drafting
-  one skill, use skill-creator.
+description: "Benchmark a skill pack’s routing, tests, design and overlap. Staff only. Requires recoup-internal."
 ---
 
 # Skill Benchmark

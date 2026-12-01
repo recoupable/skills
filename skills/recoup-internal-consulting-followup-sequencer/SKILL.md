@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-followup-sequencer
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Generate the timed follow-up cadence for a deal, personalized to the client's stated stakes. Use after a call or proposal, on \"draft follow-ups\", \"they went quiet\", \"what do I send next\"."
+description: "Draft timed follow-ups after a call or proposal using the buyer’s stakes. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Follow-Up Sequencer

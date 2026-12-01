@@ -1,6 +1,6 @@
 ---
 name: recoup-platform-connect-account
-description: Connect your real Recoup account through the host's MCP OAuth sign-in and verify artist access. Use for "set up Recoup", "connect my account", "connect Claude to Recoup", "I just joined", or "log in". Use separate API credentials only for REST-only capabilities or skills-only installations.
+description: "Connect a Recoup account by OAuth and verify artist access."
 ---
 
 # Recoup — Connect Account

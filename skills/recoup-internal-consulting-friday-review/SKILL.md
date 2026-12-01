@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-friday-review
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The weekly content + system review ritual. Use on \"run the Friday review\", weekly cadence, or \"what should I write this week\". Good candidate to wire as a scheduled task."
+description: "Run the weekly content and workspace review and select next topics. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Friday Review

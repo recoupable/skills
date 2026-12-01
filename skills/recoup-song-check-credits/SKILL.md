@@ -1,6 +1,6 @@
 ---
 name: recoup-song-check-credits
-description: "Compare songwriter, producer and performer credits for a specific song across supplied split sheets, distributor records and available registry sources. Use for \"check my song credits\", \"who wrote this song\", or \"do these splits match the credits\". Separates recording roles from composition shares and returns cited conflicts or missing details; does not register rights or infer ownership from a credit. Verifying whether a requested correction now appears at a DSP belongs to release metadata checks."
+description: "Compare a song’s writers, producers, performers and splits across contracts and registries. Flag credit and share conflicts."
 ---
 
 # Check my song credits

@@ -1,6 +1,6 @@
 ---
 name: recoup-release-check-metadata
-description: "Compare a release's titles, artist and contributor credits, identifiers, dates and track order across distributor exports, supplied correction receipts and available provider listings. Use for \"check my release metadata\", \"did these credit corrections go through\", or \"compare Spotify with this distributor export\". Returns exact discrepancies and correction status; does not submit changes to distributors."
+description: "Compare release credits, IDs, dates and track order across providers and correction receipts. Verify changes without submitting them."
 ---
 
 # Check my release metadata

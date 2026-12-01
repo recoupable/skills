@@ -1,17 +1,6 @@
 ---
 name: recoup-internal-task-email-audit
-description: >-
-  INTERNAL — Recoup staff tooling. Never use for customer-facing or artist requests.
-  Audit the health of scheduled-task emails over a time window: what the
-  customer-prompt-task runs actually delivered, how many empty/malformed sends the
-  API guard blocked, per-account/per-recipient breakdown, and whether agents used
-  the reliable helper vs hand-rolled curl. Use when asked "how did the tasks run
-  last night", "what emails went out from tasks", "are we still sending empty
-  emails", "task email health", "did the empty-email fix hold". Produces a
-  per-run table (one row per Trigger.dev `customer-prompt-task` run: run_id,
-  recipient, prompt, email subject, body kb) plus a headline, a per-run **tool-call
-  trace**, and a **`has_hallucinated_data`** / `expected_data_source` content check.
-  Reads the Trigger.dev run list + `email_send_log` and `chats`/`chat_messages` (Supabase).
+description: "Audit scheduled-task emails for missing content, failures and delivery evidence. Staff only. Requires recoup-internal."
 ---
 
 # Task-email health audit

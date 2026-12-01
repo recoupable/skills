@@ -1,6 +1,6 @@
 ---
 name: recoup-content-make-graphics
-description: Make still-image assets for an artist — cover art, thumbnails, carousels, promo/announcement graphics, and quote/lyric cards. Use for "make cover art", "a thumbnail", "a carousel", "a promo graphic", or "a quote card". Picks the format from the ask, generates to spec, and verifies the render before claiming done. Stops at the asset; never posts.
+description: "Make still cover art, thumbnails, carousels, lyric cards or promo graphics."
 ---
 
 # Recoup Content — Make Graphics

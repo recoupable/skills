@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-reconcile-royalties
-description: "Reconcile music royalty statements, contractual earnings, remittances and relevant bank receipts with source controls and explained exceptions. Use for 'reconcile these publishing royalties', 'why did my royalty income drop', 'check my producer royalties', or a context-qualified royalty deposit match. Works from statements alone; generic bank payments and unrelated invoices do not trigger this skill."
+description: "Reconcile royalty statements, contract earnings, remittances and bank deposits. Explain shortfalls and payment gaps."
 ---
 
 # Reconcile royalties

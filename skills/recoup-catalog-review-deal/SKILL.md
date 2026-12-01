@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-review-deal
-description: Review and underwrite a proposed music catalog transaction using seller evidence. Build earnings eligibility, NPS/NLS scenarios, concentration, a deal dashboard or an investment memo. Use for acquisition, sale or financing review; royalty statements alone do not imply a deal. Review does not contact the seller, negotiate, accept terms or execute transfers. Public-data estimates and standalone royalty reconciliation have separate entry points.
+description: "Underwrite a catalog acquisition, sale or financing using seller earnings and deal evidence."
 ---
 
 # Recoup Catalog — Review Deal

@@ -1,6 +1,6 @@
 ---
 name: recoup-roster-onboard
-description: Bootstrap an empty org's roster — gather the confirmed roster, verify each Spotify identity, then resolve/attach and enrich artists through recoup-roster-add-artist in bounded parallel batches. Resume partial onboarding from saved identities and workspace scope. Use for "set up our roster", "we have no artists yet", "onboard our whole roster", "import these artists", or when recoup-platform-build-os / recoup-platform-connect-account finds an empty roster. For a single artist use recoup-roster-add-artist; to see the roster use recoup-roster-list-artists.
+description: "Bootstrap an empty organization’s full roster and verify each artist."
 ---
 
 # Recoup — Onboard Roster

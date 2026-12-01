@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-comms-logger
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Log a single comms event on a deal/client (you sent, they replied, it was opened, you got a message) and reconcile state. Use on \"I sent that\", \"he replied\", \"they opened it\", \"got a reply from {name}\", \"just emailed {name}\", or a screenshot of a sent/received message. Faithfully records the as-sent/as-received text + the engagement signal (open != reply), then updates the deal AGENTS.md, _board.md, any active followups sequence, and whose ball it is. NOT recoup-internal-consulting-call-processor (the heavy \"new material -> extract + mine\" loop for transcripts/notes/results) and NOT recoup-internal-consulting-inbox-triage (the radar for what needs a reply across deals) -- this is the light \"log one touch and reconcile\" move."
+description: "Log one sent message, reply or open and update the deal. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Comms Logger

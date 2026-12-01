@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-import-catalog
-description: "Turn a supplied distributor or repertoire CSV/spreadsheet into an organized, traceable catalog of releases, recordings and available composition links, with duplicates and uncertain matches flagged. Use for \"import my catalog\", \"load this distributor spreadsheet\", or \"organize this repertoire export\". Saves through a supported importer when available; does not establish ownership, distribute recordings or value a deal."
+description: "Import a distributor spreadsheet and flag duplicates and missing catalog data."
 ---
 
 # Import my catalog

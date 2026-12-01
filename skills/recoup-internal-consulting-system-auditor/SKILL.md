@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-system-auditor
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Reconcile and health-check the whole workspace. Use on \"audit the system\", \"is everything up to date\", or periodically."
+description: "Audit the consulting workspace for stale or inconsistent records. Staff only. Requires recoup-internal."
 ---
 
 # Consulting System Auditor

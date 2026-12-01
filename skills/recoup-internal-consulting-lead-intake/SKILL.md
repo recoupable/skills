@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-lead-intake
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Triage a brand-new inbound lead. Use when a new prospect appears — a fresh inquiry email, a first-call transcript, \"new lead\", \"qualify this prospect\", \"should I take this deal\". Verifies the lead against primary sources, creates the pipeline folder, qualifies the buyer, and opens a CRM record."
+description: "Verify and qualify a new inbound lead and open its CRM record. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Lead Intake

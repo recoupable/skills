@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-integration-onboarding
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Connect a new external data source or channel to the selected business workspace, define ownership and scope, and verify one authorized read through the workflow."
+description: "Connect a workspace data source and verify an authorized read. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Integration Onboarding

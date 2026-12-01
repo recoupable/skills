@@ -1,12 +1,6 @@
 ---
 name: recoup-platform-track-onboarding
-description: >-
-  Check a Recoup user's setup for their intended workflow and identify the next
-  applicable step. Use for "where am I in my Recoup setup", "did I finish
-  onboarding", "onboarding status", or "activation checklist". Supports artists,
-  writers, publishers, labels and file-based catalog work. Reads available account
-  evidence and routes the next requested setup task; never requires an artist,
-  valuation, claimed catalog, payment or scheduled task for every user.
+description: "Check a user’s setup and identify their next onboarding step."
 ---
 
 # Recoup — Track onboarding

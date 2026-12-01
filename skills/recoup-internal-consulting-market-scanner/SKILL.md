@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-market-scanner
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Capture niche intelligence and buying signals. Use on \"research this market/niche\", \"what are the buying signals here\", or when evaluating a new vertical."
+description: "Research a market niche for buying signals and new opportunities. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Market Scanner

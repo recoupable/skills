@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-content-design-motion
-description: Create and refine Recoup feature-announcement films, product demos, and marketing motion graphics with art direction, generated media, precise typography, and editable choreography. Internal only; use when the request explicitly contains recoup-internal and asks for motion design or a feature-launch video. Does not generate a customer release pack or publish content.
+description: "Design and animate Recoup product announcements, demos and feature films. Staff only. Requires recoup-internal."
 metadata:
   version: 1.1.0
 ---

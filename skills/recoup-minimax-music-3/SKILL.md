@@ -1,6 +1,6 @@
 ---
 name: recoup-minimax-music-3
-description: Generate an original song with MiniMax Music 3 on fal, for a film, an ad, a demo or a release. Covers the two inputs the model takes (a structured Caption and tagged Lyrics), how to write lyrics that survive generation, the exact fal call and its cost, and the checks to run on the returned audio before anything is built on top of it. Use when asked to "make a song", "generate a track", "write the song for this video", "score this", or when a music video needs a song that does not exist yet. For an artist's already-released song use recoup-music-video instead; for analysing an existing recording use recoup-song-analyze-audio.
+description: "Generate a song directly with MiniMax Music 3 on fal using tagged lyrics and a structured caption."
 ---
 
 # MiniMax Music 3

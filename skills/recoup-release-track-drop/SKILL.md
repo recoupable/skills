@@ -1,6 +1,6 @@
 ---
 name: recoup-release-track-drop
-description: Confirm a release actually dropped and build a launch-day alert — checks whether the single/album went live and surfaces the first-day signals. Use for "did [artist]'s single drop", "launch alert", or "watch for the drop". Idempotent and dated; saves to the release workspace. For ongoing weekly streaming-spike watching use recoup-research-weekly-brief.
+description: "Check if a single or album went live and prepare a launch-day alert with first-day signals."
 ---
 
 # Recoup Release — Track Drop

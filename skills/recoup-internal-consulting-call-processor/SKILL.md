@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-call-processor
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The auto-manage orchestrator. Use whenever new client/deal material lands — a transcript, meeting note, email, or result — or when the user says \"process this call\", \"ingest this\", \"handle this transcript\". Runs the full keep-the-system-current loop end to end."
+description: "Process new client calls, emails or results and update deal records. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Call Processor

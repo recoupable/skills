@@ -1,6 +1,6 @@
 ---
 name: recoup-platform-build-os
-description: Scaffold a music company's working OS in its own repository, with a self-managing workspace, read-only health checks, reusable knowledge and portable skills. Use for "set up our label OS", "build our publishing workspace", "organize our catalog operations repo", or "mirror my roster into folders". Select the actual core objects (artists/releases, compositions/parties or catalog cases); use supported Recoup records when available and private file workflows otherwise. No artist roster, valuation or account claim is required for every music business.
+description: "Set up a music company’s operating workspace and skills in its repository."
 ---
 
 # Recoup — Build Music Workspace

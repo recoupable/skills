@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-expansion-spotter
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Identify land-and-expand opportunities within a client. Use during/after delivery, at QBR time, or \"where can we grow this account\"."
+description: "Find expansion opportunities in an existing client account. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Expansion Spotter

@@ -1,6 +1,6 @@
 ---
 name: recoup-nft-valuation
-description: Measure an artist's onchain NFT earnings from public chain data and fold them into a catalog valuation without inflating it. Use for "what did this artist earn from NFTs", "value an NFT artist's catalog", "include NFT sales in the valuation", "measure Zora/Foundation/Sound sales", or any catalog valuation where the artist sold music NFTs. Streaming-only valuations understate web3-native artists — often by an order of magnitude.
+description: "Measure onchain artist NFT earnings for a defensible catalog valuation."
 ---
 
 # Recoup — NFT Valuation

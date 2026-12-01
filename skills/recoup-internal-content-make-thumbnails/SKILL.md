@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-content-make-thumbnails
-description: Create cinematic animated thumbnails for Recoup MCP extension workflow cards, including prompts, video generation, visual review, and gallery integration. Use only when the request explicitly includes recoup-internal and asks for MCP extension thumbnails, looping card preview films, or recreating the Recoup gallery video style.
+description: "Make animated thumbnails for Recoup MCP workflow cards. Staff only. Requires recoup-internal."
 ---
 
 # Make MCP extension thumbnails

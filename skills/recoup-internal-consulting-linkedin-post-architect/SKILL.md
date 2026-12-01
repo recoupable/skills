@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-post-architect
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Structure a high-performing LinkedIn post — pick the archetype and founder format (build log, documented failure, value post, receipt, contrast hook, milestone chapter), write a scroll-stopping hook, shape the body, format for mobile, choose the in-post CTA, and decide whether to pair an infographic. Use on \"write a LinkedIn post\", \"make this post perform/go viral\", \"what hook should I use\", \"structure this for LinkedIn\", \"turn this insight into a LinkedIn post\", \"write a build log / failure / receipt / milestone post\", or right after recoup-internal-consulting-content-drafter. This is the post-STRUCTURE layer; recoup-internal-consulting-copy-writer still governs voice/anti-slop, recoup-internal-consulting-linkedin-publisher ships it."
+description: "Structure a LinkedIn post’s hook, body, call to action and format. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Post Architect

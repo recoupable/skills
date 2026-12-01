@@ -1,11 +1,6 @@
 ---
 name: recoup-internal-dev-post-review
-description: >-
-  Draft, post, or update Recoup delivery and review summaries in Slack #code-review.
-  Recoup staff only. Requires the explicit recoup-internal keyword. Use for
-  "post this to Slack code review", "summarize what shipped for the team", or
-  "update the existing Slack review post". Technical PR review, GitHub delivery,
-  and Vercel Board posts have their own workflows.
+description: "Draft, post or update an authorized Recoup delivery summary in Slack’s code-review channel. Staff only. Requires recoup-internal."
 ---
 
 # Recoup code review posts

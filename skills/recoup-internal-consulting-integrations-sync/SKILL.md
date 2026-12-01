@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-integrations-sync
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The anti-staleness engine for external integrations. Use on the Friday cadence, on \"sync the integrations\", \"is the CRM in sync\", \"refresh granola/attio/linkedin/gmail/slack\", or whenever the repo might have drifted from Attio/Granola/LinkedIn/Gmail/Slack. Reconciles live sources against the repo and reports what changed and what's stale."
+description: "Reconcile workspace records with live CRM, meetings, email and other integrations. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Integrations Sync

@@ -1,13 +1,6 @@
 ---
 name: recoup-internal-upwork
-description: >-
-  INTERNAL — Recoup staff tooling. Invoke only when the request includes
-  "recoup-internal". Run the Upwork pipeline from job search and bid triage
-  through proposals, replies, client calls, and converting trials. Use for
-  "apply to this Upwork job", "write an Upwork proposal", "should I bid on this",
-  "find jobs worth applying to", "prep for the client call", or "follow up on my
-  proposals". Requires a local workspace and read access to repositories behind
-  any claims in the proposal.
+description: "Find Upwork jobs, triage bids, draft proposals and follow up. Staff only. Requires recoup-internal."
 ---
 
 # Upwork: find work and win it

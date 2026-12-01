@@ -1,6 +1,6 @@
 ---
 name: recoup-release-manage-delivery
-description: "Carry out authorized corrections to already delivered music releases, eligible UGC monetization enrollment and distributor migration/redelivery with per-destination verification. Use for 'correct this delivered producer credit', 'move these releases to a new distributor' or 'enroll my existing recordings in Content ID'. Metadata checks and internal release creation do not authorize delivery changes."
+description: "Submit authorized corrections to delivered releases, enroll eligible UGC or migrate distributors. Verify each destination."
 ---
 
 # Manage delivered releases

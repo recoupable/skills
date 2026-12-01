@@ -1,6 +1,6 @@
 ---
 name: recoup-research-playlist-targets
-description: Find which playlists an artist or whole catalog should target and where the placement gaps are — catalog-wide playlist strategy from research data. Use for "which playlists should we target", "placement gaps", "editorial vs algorithmic", or "which catalog tracks to push". This is desk strategy from data; to pitch ONE song from its audio use recoup-song-placement-pitch.
+description: "Find target playlists and placement gaps for an artist or catalog."
 ---
 
 # Recoup Research — Playlist Targets
