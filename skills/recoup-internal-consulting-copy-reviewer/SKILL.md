@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-copy-reviewer
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Reader-reaction review of a finished draft, run through a fresh-context subagent that ROLE-PLAYS the owner's ICP customer (a founder / CEO / C-suite exec of a $5M-$500M creative, music, entertainment, CPG, or marketing company, sometimes a larger construction firm). Use BEFORE the copy-editor on any post, article, script, website copy, or email — or on \"review this from the customer's eyes\", \"would my ICP care\", \"reader reaction\", \"is this too technical\". Dispatches a fresh-eyes subagent that reads AS the customer top to bottom, thinking aloud line by line (a real first-read reaction, in order), then gives a short verdict — unclear jargon, trust, emotion, where they tune out, and whether they'd share it. The main agent then rewrites from that read. NOT the craft/slop pass — that is recoup-internal-consulting-copy-editor, which runs after."
+description: "Review a draft from the target customer’s perspective before copyediting. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Copy-Reviewer (the customer's eyes)

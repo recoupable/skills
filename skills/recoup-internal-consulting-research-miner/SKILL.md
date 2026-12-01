@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-research-miner
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Mine the external AI & Agents research wiki for content. Use on \"harvest research\", \"content ideas from research\", \"mine the research wiki\", on the Friday cadence, or whenever the configured research wiki has new material. Turns its cited analysis into atomic signals (signals/) that show the practice's agent/skill expertise — read-only; never copies wiki pages in."
+description: "Extract cited content ideas from the AI and agents research wiki. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Research Miner

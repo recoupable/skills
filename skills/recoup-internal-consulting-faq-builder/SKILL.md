@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-faq-builder
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Capture a recurring answer as a canonical FAQ. Use when a question gets answered a second time, or \"add this to the knowledge base/FAQ\"."
+description: "Turn a recurring answer into a reusable FAQ entry. Staff only. Requires recoup-internal."
 ---
 
 # Consulting FAQ Builder

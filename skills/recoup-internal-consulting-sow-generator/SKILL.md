@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-sow-generator
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Generate a Statement of Work under the existing MSA. Use on \"draft the SOW\", \"scope this engagement\", after a deal is won, or when adding a new workstream/expansion."
+description: "Draft a statement of work under the client’s existing master agreement. Staff only. Requires recoup-internal."
 ---
 
 # Consulting SOW Generator

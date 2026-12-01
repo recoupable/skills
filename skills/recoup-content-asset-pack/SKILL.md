@@ -1,6 +1,6 @@
 ---
 name: recoup-content-asset-pack
-description: 'Create a release pack or content pack for a song: cohesive video clips, artwork, quote cards, a carousel, a visualizer and captions. Use for "create a release pack", "content pack", "30 posts for the launch", catalog rediscovery, an anniversary, a reissue or a remix campaign. Collect essential missing context inline, preserve the job through sign-in, and quote before paid generation. Stops at inspected assets; never posts. For a release plan or rollout schedule without media, use recoup-release-plan-rollout.'
+description: "Build a song’s release assets, including video, art, carousels and captions."
 ---
 
 # Recoup Content — Asset Pack

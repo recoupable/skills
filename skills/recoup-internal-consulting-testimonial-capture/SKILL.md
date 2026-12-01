@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-testimonial-capture
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Capture a testimonial and logo rights. Use at a milestone, 30–60 days into an engagement, after a value review, or \"ask for a testimonial\"."
+description: "Request client testimonials and permission to use their logo. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Testimonial Capture

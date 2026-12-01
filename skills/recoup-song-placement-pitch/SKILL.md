@@ -1,6 +1,6 @@
 ---
 name: recoup-song-placement-pitch
-description: Turn one song into placement materials from its audio — a playlist/editorial pitch and a music-supervisor sync brief, grounded in the song's actual sound. Use for "playlist pitch", "pitch to Spotify", "sync brief", or "where could this be placed". Requires a public audio URL. For catalog-wide playlist strategy (no audio) use recoup-research-playlist-targets.
+description: "Use a song’s audio to draft a playlist pitch and a music-supervisor sync brief."
 ---
 
 # Recoup Song — Placement Pitch

@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-register-catalog
-description: "Prepare and carry out authorized music-rights registrations, ordinary claims on existing records, amendments, recording-work matches and registry or administrator transfers through verified provider routes. Use for 'register these works', 'claim my share of this existing work', 'amend my registration' or 'match this recording to my composition'. Substantive contested rights and held-payment disputes belong to claim resolution."
+description: "File authorized rights registrations, ordinary claims, amendments, recording-to-work matches and registry transfers."
 ---
 
 # Register a catalog

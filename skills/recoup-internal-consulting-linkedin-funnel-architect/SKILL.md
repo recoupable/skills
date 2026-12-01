@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-funnel-architect
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Architect or audit a LinkedIn profile-as-funnel — turn the profile into a landing page, build the offer ladder (free top → qualifying application bottom), and wire posts into it. Use on \"audit my LinkedIn funnel/profile\", \"turn my profile into a funnel\", \"fix my LinkedIn profile\", \"build my offer ladder\", \"set up a waitlist/application\", \"where are the gaps in my funnel\". Audit mode scores the current setup and lists fixes; build mode gives templates for each piece."
+description: "Audit a LinkedIn profile, offer ladder and application funnel. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Funnel Architect

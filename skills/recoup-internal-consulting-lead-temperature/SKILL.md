@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-lead-temperature
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Score a lead's relationship temperature (0-10) and posture from their full communications graph, so follow-ups match where the relationship actually stands. Use before drafting any re-engagement or outreach to a known lead, on \"what's their temperature\", \"score this lead\", or in the Friday warm-leads sweep."
+description: "Score a lead’s warmth from communication history before re-engagement. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Lead Temperature

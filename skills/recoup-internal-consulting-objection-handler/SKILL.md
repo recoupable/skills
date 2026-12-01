@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-objection-handler
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Turn a raw objection into a tailored response. Use when a prospect pushes back — \"they said it's too expensive\", \"they want to think about it\", \"how do I respond to this objection\"."
+description: "Respond to a specific prospect objection using the deal’s context. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Objection Handler

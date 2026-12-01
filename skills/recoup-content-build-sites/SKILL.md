@@ -1,6 +1,6 @@
 ---
 name: recoup-content-build-sites
-description: Design and build engaging interactive websites using a curated library of 60 interactive experiences plus 104 visual, motion and game references, including games, creative tools, brand campaigns and digital experiences. Use when creating or improving a fan site, artist experience, brand activation, playable website, interactive microsite, or a Sites concept, creative direction, implementation or review. Helps choose an understandable activity, produce a worthwhile result and carry that interaction through the finished site.
+description: "Build interactive artist sites, games and creative web experiences."
 ---
 
 # Build a worthwhile interactive site

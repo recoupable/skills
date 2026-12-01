@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-proposal-drafting
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Draft a situational-assessment proposal from a discovery transcript or discovery analysis. Use when a qualified deal needs a proposal, or the user says \"draft a proposal\", \"write the SOW\", \"put together options\". Applies the 3-option, 5-10x pricing framework. Send within 48h. A paid AI-enablement entry offer belongs to recoup-internal-consulting-enablement-offer."
+description: "Draft a situational-assessment proposal from qualified discovery, before commercial approval or visual design. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Proposal Drafting

@@ -1,6 +1,6 @@
 ---
 name: recoup-content-make-video
-description: 'Make finished short-form video for an artist — a 9:16 TikTok/Reel/Short of the artist + song, a lyric video, a no-text visualizer/Spotify Canvas, or per-platform reformats of existing footage. Use for "make a TikTok/Reel/Short", "lyric video", "visualizer/Canvas", or "reformat this for TikTok". Modes: short, lyric, visualizer, reformat. Verifies the render before claiming done; stops at the asset. For the clip-worthy moment first, use recoup-song-find-hook.'
+description: "Make vertical music promos, lyric videos, visualizers and platform cuts."
 ---
 
 # Recoup Content — Make Video

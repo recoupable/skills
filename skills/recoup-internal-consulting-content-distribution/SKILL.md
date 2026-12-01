@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-content-distribution
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Distribute one finished pillar article across every channel the same way — republish the same copy to the owned blog + LinkedIn newsletter + X (as an article, never a thread), ship the always-on companions (a LinkedIn promo post + an email to the list), point every link at the owned canonical URL, then find the live post and monitor its engagement into leads. Use after an article is written or published, on \"distribute this\", \"post it everywhere\", \"atomize this article\", \"where else should this go\", or when promoting a piece in content/04-published/."
+description: "Distribute a finished article and companion posts across publishing channels. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Content Distribution

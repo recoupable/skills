@@ -1,6 +1,6 @@
 ---
 name: recoup-content-connect-fans
-description: Add Recoup's Spotify fan connection to an artist site using an existing eligible account, including site attribution, activation, the public connection button and retrieving connected fans. Use for "add login with Spotify", "connect fans to my Recoup account", or "collect Spotify fans on this release site". Works with externally built sites as well as Recoup Sites.
+description: "Add Spotify fan sign-in to an artist site and verify attribution."
 ---
 
 # Connect a site's fans to the artist

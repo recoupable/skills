@@ -1,6 +1,6 @@
 ---
 name: recoup-platform-email-helper
-description: Send an email via the Recoup API the reliable way — a Node helper that serializes the body correctly and fails loudly instead of sending an empty email. Use whenever a task needs to email a report/summary/notification to the account owner or a recipient. ALWAYS use this script to send email; never hand-build `curl … -d "{…}"` with inline `jq`/shell interpolation (that silently produces empty "Message from Recoup" footer-only emails). Pairs with recoup-platform-api-access (which it sends through).
+description: "Send a report or notification through Recoup’s email helper and verify the body is nonempty."
 ---
 
 # Sending email from a task

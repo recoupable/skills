@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-client-reconstruct
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Rebuild a client/deal folder from scratch using historical data. Use when a Won client or active deal has no folder (or a stale one), on \"reconstruct <client>\", \"we have history with X but no folder\", or after Attio shows a deal the filesystem is missing. Grounds the dashboard in Granola + Attio."
+description: "Rebuild a missing or stale client workspace and deal folder from historical records. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Client Reconstruct

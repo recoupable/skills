@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-outbound-email
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The process every personalized outbound email runs through before it is staged — gather full context on the person, decide who it is really for and what the objective is (set by temperature), simulate the reader, and pass the pre-send gate. Use when drafting or reviewing any 1:1 nudge, follow-up, broadcast, or stakeholder note. Voice and craft live in recoup-internal-consulting-copy-writer; the context gather lives in recoup-internal-consulting-lead-context."
+description: "Prepare personalized outbound email and check the draft before sending. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Outbound Email

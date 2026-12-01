@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-deal-stage-mover
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Advance a deal cleanly when its state changes. Use on \"move X to proposal\", \"we won/lost the deal\", \"X signed\", or any pipeline stage change. Keeps folders, the board, and the CRM in sync."
+description: "Update folders, board and CRM when a deal changes stage. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Deal Stage Mover

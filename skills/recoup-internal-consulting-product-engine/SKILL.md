@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-product-engine
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Turn verified user-facing releases and merged PRs into cited product-update signals and draft article, LinkedIn, and email bundles. Use for announcing shipped product work; never infer deployment or adoption from a merge alone."
+description: "Draft announcements from verified user-facing releases and source evidence. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Product Engine

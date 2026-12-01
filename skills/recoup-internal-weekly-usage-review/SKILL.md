@@ -1,18 +1,6 @@
 ---
 name: recoup-internal-weekly-usage-review
-description: >-
-  INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke
-  ONLY when the request explicitly includes "recoup-internal" (e.g.
-  "recoup-internal run the weekly usage review"). Never use for customer-facing
-  or artist requests.
-  Produce a fleet-wide, period-scoped business review of the Recoup platform:
-  who logged in and visited the web UI, what changed in Stripe (signups, trials,
-  billings, cancellations, paid roster), who consumed credits and on what,
-  AI Gateway spend reconciled against the credits ledger, and which customers
-  hold the most valuable catalogs. Use when asked for a "weekly usage review",
-  "week in review", "what happened while I was gone", "who used the product
-  this week", "business pulse", or a vacation catch-up. For a single account's
-  deep dive use recoup-internal-account-health-report instead.
+description: "Review platform-wide usage, subscriptions, credit spend and catalog value. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Weekly Usage Review

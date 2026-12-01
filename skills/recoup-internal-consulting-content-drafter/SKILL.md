@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-content-drafter
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Turn an idea or insight into a publish-ready draft. Use on \"draft a post/blog about X\", \"write this up\", or when promoting a signal from signals/."
+description: "Turn an idea or insight into a publishable post or article draft. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Content Drafter

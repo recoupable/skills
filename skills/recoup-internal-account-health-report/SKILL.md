@@ -1,19 +1,6 @@
 ---
 name: recoup-internal-account-health-report
-description: >-
-  INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke
-  ONLY when the request explicitly includes "recoup-internal" (e.g.
-  "recoup-internal account health for this account"). Never use for
-  customer-facing or artist requests.
-  Produce an account-status / account-health snapshot for a Recoup account from
-  an email, account ID, or artist name. Resolves the account, pulls its artists,
-  socials, chats, scheduled tasks, sandboxes, credits and subscription, then
-  generates an ACCOUNT.md, a per-artist ARTIST.md tree, and a polished status
-  PDF. Use when asked to "check this account", "account status", "account
-  health", "how are they using the product", "what artists / chats does this
-  account have", "evaluate this user/profile", or to find the sign-in email
-  behind an artist. Requires a Recoup API token (an admin token can inspect any
-  account; an owner token only its own).
+description: "Report one account’s artists, usage, subscription and account health. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Account Health

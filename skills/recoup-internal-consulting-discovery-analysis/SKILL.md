@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-discovery-analysis
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Analyze a sales/discovery call transcript to surface stakes, pain points, success metrics, objections, gaps, and buyer qualification. Use after a discovery call, when triaging a new lead transcript, or when the user says \"analyze this call\", \"qualify this buyer\", \"what's at stake here\". Feeds the selected offer: enablement-first training or a situational-assessment proposal."
+description: "Qualify a buyer’s pains, stakes, objections and metrics from a discovery call. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Discovery Analysis

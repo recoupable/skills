@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-skill-packager
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Validate and package changes in the explicitly selected plugin repository, then publish only when authorized. Use for packaging, releasing, or refreshing skills."
+description: "Validate and package a selected skill plugin. Publish only when authorized. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Skill Packager

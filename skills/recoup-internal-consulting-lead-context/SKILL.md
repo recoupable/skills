@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-lead-context
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Assemble a grounded context dossier on a lead BEFORE any outreach or personalization, so drafts are accurate and the agent never punts \"I need your input\" on something it could look up itself. Run before recoup-internal-consulting-email-atomizer, recoup-internal-consulting-followup-sequencer, or any 1:1 outreach, especially for content-sourced leads (LinkedIn engagers)."
+description: "Build a source-backed prospect dossier before personalizing outreach. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Lead Context

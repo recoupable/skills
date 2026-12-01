@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-nightly-janitor
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Phase 2 of the nightly pipeline — the workspace reconciler. Runs after the ingestion sweep, reads the digest's \"Needs you\" queue, and does the higher-judgment MUTATIONS capture deliberately skips: create prospect dashboards (lead-intake), reconcile Attio↔folder drift, move deals across funnel stages (evidence-gated), refresh stale dashboards, regenerate indexes, archive dead files. Use on \"run the janitor\", \"reconcile the workspace\", \"clear the digest queue\", or as the nightly post-capture ritual. Mutating + evidence-gated — never the capture step."
+description: "Reconcile CRM and workspace drift after nightly ingestion. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Nightly Janitor (workspace reconciler)

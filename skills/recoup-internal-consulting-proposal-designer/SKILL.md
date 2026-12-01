@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-proposal-designer
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Render approved proposal copy and commercial terms as a branded two-page HTML/PDF document. Use after proposal drafting and pricing, when the user needs the final visual artifact."
+description: "Render approved proposal copy and terms as a branded two-page PDF. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Proposal Designer

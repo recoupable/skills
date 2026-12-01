@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-stakeholder-update
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. The writing style for a quick update or recap to an external stakeholder (client sponsor, champion, exec, partner) after a session, milestone, or to flag a blocker plus an ask. Use on \"draft an update to {name}\", \"recap the session for the client\", \"send {sponsor} a quick note\", \"status update\", \"check in with {stakeholder}\". Runs on top of recoup-internal-consulting-outbound-email (the process) and recoup-internal-consulting-copy-writer (the voice), shaping them into a fast, scannable update built on simplicity, clarity, and play. Not for internal post-session notes (those are unfiltered, the owner's POV) and not the formal bi-weekly progress report (heavier) — this is the light note between them."
+description: "Write a short client or sponsor recap, blocker or decision request. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Stakeholder Update

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-account-reality
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Build or refresh the \"Reality\" section for a client or lead by traversing every comms channel holistically, then synthesizing — explicitly flagging missing data. Use before any big account move, on \"what's really going on with X\", \"refresh the reality for X\", when a dashboard looks stale or assumed, or before drafting outreach to a customer/lead."
+description: "Summarize the client’s current situation from existing communications and flag evidence gaps before an account decision. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Account Reality

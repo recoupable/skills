@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-dev
-description: INTERNAL — Recoup staff tooling. Never use for customer-facing or artist requests. Write, maintain, and implement GitHub issues in the Recoup house style — from tracking-issue structure (Goal, PRs matrix, Open/Done lifecycle, evidence rules) through documentation-driven delivery (docs-first contract, TDD red-green-refactor, preview verification, docs-API-reality reconciliation, PR review hygiene). Use when the user says "write an issue", "create a tracking issue", "update the issue", "implement this issue", "ship issue #N", "build out this tracker", or hands you any dev work that needs an issue written or delivered. Covers the full loop: issue authoring through shipped code.
+description: "Write, maintain or implement GitHub issues in Recoup’s engineering workflow. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Dev: Issues & Implementation

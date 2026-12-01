@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-hooks
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Write or critique the first line of a LinkedIn post (the hook) using patterns reverse-engineered from real top-performing posts. Use on \"write hooks for this\", \"give me 10 hooks\", \"fix this hook\", \"why won't this hook land\", \"what's a scroll-stopping opener\", or whenever drafting/critiquing a post's line 1. This is the dedicated hook engine; recoup-internal-consulting-linkedin-post-architect handles whole-post structure and defers here for the hook; recoup-internal-consulting-copy-writer governs voice/anti-slop."
+description: "Write or critique the opening line of a LinkedIn post. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Hooks

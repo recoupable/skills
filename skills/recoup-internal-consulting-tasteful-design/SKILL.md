@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-tasteful-design
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Apply the current Recoup identity across graphics, video, slides, proposals and interfaces. Resolves brand selection, packaged fonts and exact logos, cross-media composition, and visual checks; explicit client brands can override house identity."
+description: "Apply Recoup or specified client branding across visuals and documents. Staff only. Requires recoup-internal."
 metadata: { "tags": "design, taste, brand, visual, motion, look-and-feel, anti-slop, house-authority" }
 ---
 

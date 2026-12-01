@@ -1,6 +1,6 @@
 ---
 name: recoup-platform-capture-lesson
-description: Capture a solved problem or reusable lesson so the next run is cheaper — the box's compounding memory. Use when the user says "that worked", "remember this", "capture this learning", "save this so we don't redo it", "write this down for next time", or after a non-trivial fix/decision in any Recoup work. Writes one deduplicated learning into the workspace's learnings/ store and makes sure future agents can find it.
+description: "Save a solved problem as reusable knowledge for future tasks."
 ---
 
 # Recoup — Capture Lesson (compounding memory)

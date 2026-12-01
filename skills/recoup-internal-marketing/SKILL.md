@@ -1,14 +1,6 @@
 ---
 name: recoup-internal-marketing
-description: >-
-  INTERNAL — Recoup staff tooling. Invoke only when the request includes
-  "recoup-internal". Run the daily marketing workflow for one of Recoup's own
-  accounts. Use for "do today's marketing", "today's content run", "make today's
-  video", "our hooks are weak", or "what should we post today". Check funnel
-  numbers and the account workspace, analyze posts, pick a topic, then build and
-  hand off the asset. Use recoup-internal-social-ship-posts for single-post
-  drafting, publishing, or measurement and recoup-internal-podcast for episode
-  production and clips.
+description: "Run Recoup’s daily marketing cycle from funnel numbers to asset handoff. Staff only. Requires recoup-internal."
 ---
 
 # Recoup Internal — Marketing (the daily run)

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-graphics
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Generate on-brand social media graphics for any platform and format — feed posts, carousels, stories/reels covers, banners and headers, profile pictures, YouTube thumbnails, Pinterest pins, Open Graph link cards, and ad creative. Renders HTML to PNG via Playwright at correct platform dimensions with safe zones. Use when asked to create a social post, carousel, slide deck for social, story/reel, cover/banner, profile picture, thumbnail, pin, OG image, or to resize/adapt one design across multiple platforms and aspect ratios (1:1, 4:5, 9:16, 16:9, 1.91:1, 2:3, banners, pfps). Visual styles live as templates in references/; output-craft playbooks (thumbnail, carousel, …) live in references/recipes/; dimensions and safe zones in references/dimensions.md. Static images only — for video, motion graphics, or anything animated, use recoup-internal-consulting-hyperframes-video."
+description: "Render branded social graphics, carousels and banners at platform dimensions. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Graphics

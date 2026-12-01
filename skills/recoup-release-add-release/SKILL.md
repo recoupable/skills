@@ -1,6 +1,6 @@
 ---
 name: recoup-release-add-release
-description: "Add a release from a supported release link or distributor export and show its available details and ordered tracks, with missing information clearly labeled. Use for \"add this release\", \"put this album in Recoup\", or \"add this distributor release export\". Saves through supported Recoup operations when available; does not distribute music or plan a campaign."
+description: "Add a release from a distributor export or link and check track order."
 ---
 
 # Add a release

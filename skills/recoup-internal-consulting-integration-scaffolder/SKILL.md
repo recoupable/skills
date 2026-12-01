@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-integration-scaffolder
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Stand up a new external-tool integration in one move. Use on \"add an integration for X\", \"connect <tool>\", \"I have an API key for X\", or whenever a new data source/channel should flow into the OS. Scaffolds integrations/<tool>/ in the house pattern."
+description: "Scaffold the code and files for a new external tool integration. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Integration Scaffolder

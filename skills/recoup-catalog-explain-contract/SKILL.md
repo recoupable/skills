@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-explain-contract
-description: "Explain a supplied music agreement in plain language, including the parties, covered music, rights, term, territory, payment/reporting rules and obligations, with clause references and unresolved questions. Use for \"explain this music contract\", \"what did I agree to\", \"summarize this license\", or \"what does this publishing deal cover\". Reviews the supplied agreement; does not sign, enforce, register rights or determine legal validity."
+description: "Explain music agreement rights, payment terms and obligations with clause references."
 ---
 
 # Explain this music contract

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-copy-writer
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Apply when writing any text for or as the user: social posts, emails, newsletters, landing pages, ads, blog posts, video scripts, sales copy, messages, or any published content. Enforces clean human-sounding prose, bans AI-slop patterns, and applies format-specific rules. NOT for internal notes, code comments, or agent-to-agent communication."
+description: "Write or revise text as the author, including emails, social posts, essays, landing pages, sales copy and scripts. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Copywriting

@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-resolve-claims
-description: "Investigate and pursue documented music-rights or royalty exceptions with a named provider or counterparty: competing catalog claims, substantively denied corrections, missing accounting, held royalties or disputed allocations. Use for 'resolve this publisher overclaim', 'challenge this denied royalty correction' or 'help resolve my publisher's payment hold'. Technical filing rejection repair stays in catalog registration. Ordinary registrations, generic claims, insurance, legal takedowns and settlement are outside this entry point."
+description: "Investigate disputed rights claims, denied corrections, missing accounting or held royalties with the named provider."
 ---
 
 # Resolve a rights or royalty exception

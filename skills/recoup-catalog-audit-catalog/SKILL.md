@@ -1,6 +1,6 @@
 ---
 name: recoup-catalog-audit-catalog
-description: "Audit a music catalog's rights, registrations, identifiers, agreements and delivery assets against supplied and accessible evidence. Use for 'audit my catalog', 'check my catalog before a sale', 'find rights or registration gaps', or 'verify this catalog after a transfer'. Produces scoped findings and remediation requirements; does not submit corrections, contact counterparties or reconcile royalty payments."
+description: "Audit catalog rights, registrations and delivery evidence before a sale or transfer. Report gaps without submitting corrections."
 ---
 
 # Audit a catalog

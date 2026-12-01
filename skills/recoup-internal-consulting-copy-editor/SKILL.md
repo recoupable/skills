@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-copy-editor
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Editorial copy-edit pass on a finished draft, run through a fresh-context subagent reviewer. Use on \"copy-edit this\", \"edit this article\", \"do an editor pass\", \"give it a hard edit\", \"review my draft\", \"check this for slop\", or as the last gate before publishing any long-form article, pillar, post, or email. Dispatches a fresh-eyes subagent that returns structured editor's notes (AI slop, non-conversational phrasing, confusing rhetoric, simpler-rewrite and narrative/storyline opportunities, and anything an editorial-outlet editor would flag); the main agent then triages and implements the accepted edits, then re-checks against the house standard."
+description: "Copyedit finished prose for wording, tone and mechanical errors. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Copy-Editor

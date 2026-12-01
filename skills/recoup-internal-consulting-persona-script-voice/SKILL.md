@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-persona-script-voice
-description: Develop transcript-grounded speaking profiles and edit spoken scripts in an authorized person's voice. Use for recoup-internal requests to make persona scripts sound like the speaker, reduce robotic or pitchy delivery, or improve public speaking without erasing identity.
+description: "Edit spoken scripts in an authorized speaker’s transcript-grounded voice. Staff only. Requires recoup-internal."
 ---
 
 # Persona script voice

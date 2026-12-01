@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-case-study-builder
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Convert delivered work into a case study. Use at engagement milestones/completion, \"write a case study\", or when a win lands."
+description: "Turn delivered client work and results into a case study. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Case Study Builder

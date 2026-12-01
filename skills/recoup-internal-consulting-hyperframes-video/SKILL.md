@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-hyperframes-video
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. >\n  The house skill for making any VIDEO — create, edit, animate, or render a video,\n  animation, or motion graphic: a promo, explainer, captioned clip, reel, lyric\n  video, title card, lower-third, logo sting, PR/changelog video, or any moving\n  composition. Built on HeyGen's HyperFrames (renders video from HTML). This one\n  skill folds the whole toolkit: it routes intent to the right workflow MODE\n  (modes/) and leans on the engine knowledge packs (engine/). Defers all\n  look-and-feel to recoup-internal-consulting-tasteful-design and pulls brand tokens from\n  DESIGN.md (via that skill) — so output matches our system and taste by default.\n  Use for anything that MOVES or renders to MP4/WebM. For a STILL image (PNG\n  social post, carousel, thumbnail, OG card) use recoup-internal-consulting-graphics instead."
+description: "Create, edit or render videos and motion graphics in HyperFrames. Staff only. Requires recoup-internal."
 metadata: { "tags": "video, animation, motion-graphics, hyperframes, router, house-skill" }
 ---
 

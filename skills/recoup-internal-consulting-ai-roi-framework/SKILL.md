@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-ai-roi-framework
-description: Plan, track, and measure a client's AI initiative portfolio using the 1-3-1 funding and realized-value framework. Use for explicit recoup-internal requests to create or refresh an AI roadmap, prioritize AI investments, set pilot gates, reconcile AI ROI, or run quarterly AI portfolio reviews across clients. Produces a funded roadmap, initiative register, benefit ledger, and scale/revise/stop decisions in the selected private workspace.
+description: "Prioritize AI pilots and measure realized returns against a funded roadmap. Staff only. Requires recoup-internal."
 ---
 
 # AI ROI framework

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-linkedin-publisher
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Prepare, publish, or schedule a LinkedIn post using the selected workspace publishing account and verified provider state. Use for LinkedIn publishing and scheduling requests."
+description: "Prepare, publish or schedule LinkedIn posts from the selected workspace account and verify provider state. Staff only. Requires recoup-internal."
 ---
 
 # Consulting LinkedIn Publisher

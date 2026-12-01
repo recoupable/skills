@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-generative-post
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Produce a finished, post-ready branded VISUAL by compositing a Higgsfield-generated background (photoreal / cinematic / illustrative imagery) with an on-brand HTML text overlay. This is \"the power move.\" Use on \"make a post image / hero image / banner / OG card with a real/cinematic/AI background and a headline\", \"put a headline on a generated image\", \"branded visual over a photo/AI background\", or whenever a social asset needs BOTH generative imagery AND clean, on-brand type. Orchestrates recoup-internal-consulting-higgsfield (the background) + recoup-internal-consulting-graphics (the overlay) and defers aesthetics to recoup-internal-consulting-tasteful-design. NOT for a pure typographic graphic on a solid/gradient field (no generated photo) → recoup-internal-consulting-graphics; NOT for raw generation with no text overlay → recoup-internal-consulting-higgsfield."
+description: "Combine a generated background and editable headline into a branded post image. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Generative Post

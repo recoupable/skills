@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-metrics-updater
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Refresh the practice metrics and dashboard. Use monthly, after a deal changes state, or \"update the dashboard/metrics\". Good scheduled-task candidate."
+description: "Refresh consulting practice metrics and their dashboard. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Metrics Updater

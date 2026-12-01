@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-content-idea-generator
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Produce test variants of an idea to find what resonates before investing. Use on \"ideas for X\", \"test this angle\", \"give me hooks for this\"."
+description: "Generate alternative angles and hooks to test a content idea. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Content Idea Generator

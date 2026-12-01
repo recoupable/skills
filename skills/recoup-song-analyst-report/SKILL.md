@@ -1,6 +1,6 @@
 ---
 name: recoup-song-analyst-report
-description: Write a full analyst report on one song from its audio — verdict, first listen, nine dimension cards, sonic identity, production craft with seven annotated bands, songwriting with timed key lines, structure, market, comparables, sync (cut windows, scene archetypes, edit points), growth and a weighted score — built from measured numbers plus a 36-question listening pass, fact-checked by script and rendered as one HTML page. Use for "full analyst report on this song", "deep-dive report on this track", "song report card", "score this song", or "everything a supervisor or A&R needs on this record". Requires a Recoup API key and a public audio URL. For a quick BPM/key/mix answer use recoup-song-analyze-audio; for only the clip moment use recoup-song-find-hook; for a pitch email use recoup-song-placement-pitch.
+description: "Write a detailed analyst report on one song’s audio and production."
 ---
 
 # Recoup Song — Analyst Report

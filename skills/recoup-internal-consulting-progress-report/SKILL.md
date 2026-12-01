@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-progress-report
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Draft a recurring client progress report from primary evidence, review it for the sponsor, and prepare the authorized delivery format. Use for biweekly or monthly engagement reports; use recoup-internal-consulting-stakeholder-update for a short session recap."
+description: "Draft recurring client progress reports from verified delivery evidence. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Progress Report

@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-positioning-refiner
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Sharpen positioning and messaging. Use on \"refine my positioning\", \"is my pitch clear\", or when entering a new niche."
+description: "Refine positioning and messaging for a niche or pitch. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Positioning Refiner

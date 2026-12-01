@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-consulting-client-onboarding
-description: "INTERNAL — Recoup staff consulting workflow. Use for recoup-internal consulting requests. Stand up a won client in one move. Use on deal won, \"onboard {client}\", \"kick off the engagement\", or right after a deal moves to closed-won."
+description: "Set up a new client workspace after the deal is won. Staff only. Requires recoup-internal."
 ---
 
 # Consulting Client Onboarding
