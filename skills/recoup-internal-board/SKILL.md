@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-board
-description: INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal" (e.g. "recoup-internal post this PR to the board"). Never use for customer-facing or artist requests. Share issues and PRs with the team on Recoup's Vercel Board (board.recoupable.dev) in the house format — one `code-review` thread per goal, mirroring Slack #code-review — with the issue as a task there and each PR-matrix row as a task in `tasks`, and keep both current as PRs open, verify and merge. Use when asked to "post this to the board", "post this PR to code-review", "update the code-review thread", "tell the team on the board", or "what's on the board".
+description: INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal" (e.g. "recoup-internal post this PR to the board"). Never use for customer-facing or artist requests. Share issues and PRs with the team on Recoup's Vercel Board (board.recoupable.dev) in the house format — one `code-review` thread per goal, mirroring Slack #code-review — with the issue as a task there and each PR-matrix row as a task in `tasks`, and keep both current as PRs open, verify and merge. Use when asked to "post this to the board", "post this PR to code-review", "update the code-review thread", "tell the team on the board", "post the standup", or "what's on the board".
 ---
 
 # Recoup Board: share work with the team
@@ -133,6 +133,23 @@ Shipped: [marketing#248](<pr url>) merged (<short sha>) ✅
 ```
 
 Check the production URL before posting; "merged" alone isn't shipped.
+
+## Post a standup at the end of the day
+
+Before wrapping up a work session, post one standup to `general`. It's the handoff the next session (and the team) starts from tomorrow, so read the latest one there first.
+
+```text
+**Standup, <Day MM-DD>**
+- **Today:** <what shipped or moved, with linked issues/PRs>
+- **Tomorrow:** <the next step>
+- **Blockers:** <what's stuck and on whom, or "none">
+```
+
+```bash
+vercel board post general --file standup.md --as claude --no-sync --scope recoup
+```
+
+Three lines, no sub-bullets. If you already posted today, edit that message instead of posting a second one.
 
 ## Rules
 

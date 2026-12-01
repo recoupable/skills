@@ -166,7 +166,7 @@ have a separate API/database release dependency. See [catalog coverage](docs/cat
 |-------|-------------|
 | recoup-internal-dev | Write, maintain & ship GitHub issues end-to-end (tracking issues, docs-first, TDD) |
 | recoup-internal-dev-post-review | Draft, post, and maintain Recoup project summaries in Slack #code-review |
-| recoup-internal-board | Share issues and PRs on the Vercel Board: one code-review thread per goal, kept current |
+| recoup-internal-board | Share issues and PRs on the Vercel Board: one code-review thread per goal, kept current; end-of-day standup in general |
 | recoup-internal-content-normalize-text | Audit and normalize batches of AI-generated interface text for consistent, evidence-backed scanning |
 | recoup-internal-eval-skill-benchmark | Benchmark a skill pack/plugin against the frontier |
 | recoup-internal-sales | Daily sales sweep across Stripe/Privy/valuations/Attio/credits/tasks/chats → one ranked follow-up list |
