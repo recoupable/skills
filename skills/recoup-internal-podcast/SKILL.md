@@ -41,7 +41,7 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 - **Every stage is shown to the owner and approved before the next one.** Record each decision with who and
   when in the episode's `edit/ANALYSIS.md`; never re-ask an approved decision.
 - **Nothing goes public without the owner's explicit go-ahead,** and the owner makes the final click. One
-  exception: the post-live steps in `references/podcast-shorts-post-steps.md` (reply, comment, tags, likes,
+  exception: the post-live steps in `references/podcast-shorts-post-steps.md` (reply, comment, tags, likes, reposts,
   related video), which the agent clicks once the owner names the clips.
 - **Run scripts from a skills worktree of your own** on `origin/main`; parallel sessions switch or delete
   shared checkouts mid-render.
@@ -62,4 +62,4 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 - `references/podcast-packaging.md` — premium episode copy (title shape, description, cold open, back catalog), the cover spec, guest photo sourcing, Spotify for Creators edits
 - `references/podcast-sandbox.md` — the optional Vercel Sandbox path: which operators use it, what stays local, one-time setup, media upload, build/run jobs, gotchas
 - `references/podcast-shorts.md` — vertical shorts: the clips table gate (triple hook, title truth, re-running old shorts), the kinetic format with a worked example (hybrid fallback), beat design and phone-width captures, Sandbox render and the QC ladder, per-platform captions and UTMs
-- `references/podcast-shorts-post-steps.md` — after each short goes live: the X reply and like, LinkedIn tags, first comment and like as the company page, the YouTube related video (the active channel must own the Short), shorts the guest's team posts, the run log
+- `references/podcast-shorts-post-steps.md` — after each short goes live (every day): the X reply, likes and reposts from both accounts, LinkedIn tags, first comment and like as the company page, the YouTube related video (the active channel must own the Short), shorts the guest's team posts, the run log
