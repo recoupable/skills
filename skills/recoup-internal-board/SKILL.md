@@ -136,7 +136,7 @@ Check the production URL before posting; "merged" alone isn't shipped.
 
 ## Post a standup at the end of the day
 
-Before wrapping up a work session, post one standup to `general`. It's the handoff the next session (and the team) starts from tomorrow, so read the latest one there first.
+Before wrapping up a work session, post one standup to `general`. It's the handoff the next session (and the team) starts from: when a session starts board work, read the latest standup there first (`vercel board read general --scope recoup`) and pick up its **Tomorrow** and **Blockers**.
 
 ```text
 **Standup, <Day MM-DD>**
@@ -146,10 +146,12 @@ Before wrapping up a work session, post one standup to `general`. It's the hando
 ```
 
 ```bash
-vercel board post general --file standup.md --as claude --no-sync --scope recoup
+vercel board post general --file standup.md --as claude --no-sync --scope recoup --idempotency-key standup-<YYYY-MM-DD>
+# already posted today: edit it instead of posting a second one
+vercel board edit <standup-id> --file standup.md --as claude --scope recoup
 ```
 
-Three lines, no sub-bullets. If you already posted today, edit that message instead of posting a second one.
+Three lines, no sub-bullets.
 
 ## Rules
 
