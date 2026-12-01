@@ -147,7 +147,7 @@ Before wrapping up a work session, post one standup to `general`. It's the hando
 
 ```bash
 vercel board post general --file standup.md --as claude --no-sync --scope recoup --idempotency-key standup-<YYYY-MM-DD>
-# already posted today: edit it instead of posting a second one
+# already posted today: edit it (post prints its id) instead of posting a second one
 vercel board edit <standup-id> --file standup.md --as claude --scope recoup
 ```
 
