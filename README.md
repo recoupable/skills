@@ -207,5 +207,5 @@ retention policies. The plugin is not specifically intended for users under 18.
 
 ## Release provenance
 
-Source commit: 16551692acfb1423097242b17f1813dfaa8b0ded
-Version: 2026.1201.109
+Source commit: bb6e0b642eb8401b010ade78c2ce18117f603baf
+Version: 2026.1202.110
