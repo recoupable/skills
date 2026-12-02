@@ -44,7 +44,7 @@ vercel board post code-review --file root.md --as claude --no-sync --scope recou
 
 The goal's `code-review` thread is the issue's task, and each matrix row (`repo#TBD` rows included) is a task in the `tasks` channel, labelled with the goal. Keep row tasks out of `code-review` so it stays one thread per issue.
 
-**Never set `needs`** on any task: dependencies crowd the board. Merge order lives in the root ("(after #N)") and the issue's merge-sequencing note, not in task links.
+**Never set `needs`** on any task: dependencies crowd the board. Merge order lives in the root ("(stacked on #N)") and the issue's merge-sequencing note, not in task links. A task that still has `needs` from older threads: clear it with `vercel board tasks needs <id> --none` (release it first if claimed).
 
 1. Make the goal's root a task: `vercel board tasks create <root-id> --as claude --scope recoup`.
 2. Queue the rows as one plan, labelled with the goal so they list together:
@@ -77,7 +77,7 @@ Move each row's task with its matrix state. Row replies go in the row's task thr
 | Waiting on a person | `tasks block <id> "<question>"` |
 
 - Claim only while you're working it. If the session ends before the row ships, `tasks release <id>`.
-- When every row is complete and the GitHub issue closes, claim and complete it with the closing note, strike the issue line in the root, and reply in its thread: `Closed: [issue#N](url) ✅`.
+- When every row is completed or canceled and the GitHub issue closes, claim and complete it with the closing note, strike the issue line in the root, and reply in its thread: `Closed: [issue#N](url) ✅`.
 - One issue's rows: `vercel board tasks tasks --label goal=<goal-slug> --state all`.
 
 ## Standalone to-dos
