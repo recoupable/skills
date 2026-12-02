@@ -1,9 +1,9 @@
 # Shorts: the manual steps after each post goes live
 
-`POST /api/posts` publishes the video and caption. Five things it can't do are done by hand on every short,
-after it is live: the X link reply, the LinkedIn first comment and @-tags, likes from the company accounts and the
-owner's personal accounts, the
-YouTube Short's related video, and the Instagram Collab invite. The owner does the Collab invite in the app.
+`POST /api/posts` publishes the video and caption. Everything else is done by hand on every short, every day,
+after it is live: the X link reply from the company account, X likes and reposts from both the company account and the
+owner's personal account, the LinkedIn @-tags, first comment and likes, the YouTube Short's related video, and the
+Instagram Collab invite. The owner does the Collab invite in the app.
 The agent does the rest in the owner's Chrome, **one batch at a time, only after the owner says go** for the
 named clips ("do ES s4 and EN s5").
 
@@ -36,12 +36,13 @@ ships in two languages, prefix the language (`en3`, `es3`) so the two runs stay 
 1. Open `x.com/<company>/status/<id>`. Chrome may open on the owner's personal account. Switch from the
    account button at the bottom left, every session.
 2. Like the post, type the reply in the reply box, wait for the link card, then click Reply.
-3. Like the post from the owner's personal account too: switch accounts, like it, then switch back.
-4. Check that the reply shows in the thread. Scrapers like fxtwitter can be slow to update the reply count.
-5. **Check the likes on `x.com/<company>/status/<id>/likes`, opened as the company account.** Only the
-   author can see that list, and both accounts must be on it. Don't trust the heart or the count: after an account switch they
+3. Repost it (Repost, not Quote) from the company account.
+4. Like and repost it from the owner's personal account too: switch accounts, like it, repost it, then switch back.
+5. Check that the reply shows in the thread. Scrapers like fxtwitter can be slow to update the reply count.
+6. **Check the likes on `x.com/<company>/status/<id>/likes` and the reposts on `.../retweets`, opened as the company
+   account.** Only the author can see those lists, and both accounts must be on each. Don't trust the heart or the count: after an account switch they
    show the previous account's state, and they can take minutes to update. If one is missing, switch to that account,
-   like the post again, switch back to the company account and re-check the list.
+   like or repost again, switch back to the company account and re-check the list.
 
 ## 4. LinkedIn (company page)
 
