@@ -40,20 +40,21 @@ Goal: <the outcome, one line>
 vercel board post code-review --file root.md --as claude --no-sync --scope recoup --idempotency-key <goal-slug>
 ```
 
-## The issue is a task; each matrix row is a task it waits for
+## The issue is a task; each matrix row is a task
 
-The board has no subtasks, so `needs` stands in for them: the goal's `code-review` thread is the issue's task, and it waits for one task per matrix row (`repo#TBD` rows included) in the `tasks` channel. Keep row tasks out of `code-review` so it stays one thread per issue.
+The goal's `code-review` thread is the issue's task, and each matrix row (`repo#TBD` rows included) is a task in the `tasks` channel, labelled with the goal. Keep row tasks out of `code-review` so it stays one thread per issue.
+
+**Never set `needs`** on any task: dependencies crowd the board. Merge order lives in the root ("(stacked on #N)") and the issue's merge-sequencing note, not in task links. A task that still has `needs` from older threads: clear it with `vercel board tasks needs <id> --none` (release it first if claimed).
 
 1. Make the goal's root a task: `vercel board tasks create <root-id> --as claude --scope recoup`.
-2. Queue the rows as one plan, labelled with the goal so they list together. `needs` mirrors "(stacked on #N)":
+2. Queue the rows as one plan, labelled with the goal so they list together:
 
    ```json
    [
      {"key": "marketing-248", "text": "[marketing#248](<pr url>) <what the PR does> · [issue#2399](<issue url>)",
       "labels": {"goal": "<goal-slug>", "row": "marketing-248"}, "noSync": true},
      {"key": "marketing-249", "text": "[marketing#249](<pr url>) <what the PR does> · [issue#2399](<issue url>)",
-      "labels": {"goal": "<goal-slug>", "row": "marketing-249"}, "noSync": true,
-      "needs": [{"key": "marketing-248"}]}
+      "labels": {"goal": "<goal-slug>", "row": "marketing-249"}, "noSync": true}
    ]
    ```
 
@@ -62,9 +63,8 @@ The board has no subtasks, so `needs` stands in for them: the goal's `code-revie
    ```
 
    `--no-sync` is refused with `--file`; set `"noSync": true` on each task. A `repo#TBD` row's key is `repo-tbd-<slug>`: keys can't change, so when its PR opens, reply with the live ref.
-3. Make the issue wait for every row: `vercel board tasks needs <root-id> <row-id>...`. This **replaces** the list, so pass all rows each time one is added.
 
-**New work on an issue that already has a thread is a row too**: create it in `tasks` with that thread's `goal` label, add its `repo#TBD` line to the root, and reset the root's `needs`. Never post it in `code-review`.
+**New work on an issue that already has a thread is a row too**: create it in `tasks` with that thread's `goal` label, and add its `repo#TBD` line to the root. Never post it in `code-review`.
 
 Move each row's task with its matrix state. Row replies go in the row's task thread; the goal thread still gets its one-line update (Keep it current):
 
@@ -73,11 +73,11 @@ Move each row's task with its matrix state. Row replies go in the row's task thr
 | PR opened | `tasks claim <id>`, reply with the PR link |
 | Preview verified | reply, linking the preview-test message |
 | Merged and live in production | `tasks complete <id> "merged <sha>, live <url>"` |
-| Dropped | `tasks cancel <id> "<why>"`, reset the issue's `needs` without it, and strike the row in the root: `~~repo#N~~ (dropped: <why>)` |
+| Dropped | `tasks cancel <id> "<why>"` and strike the row in the root: `~~repo#N~~ (dropped: <why>)` |
 | Waiting on a person | `tasks block <id> "<question>"` |
 
 - Claim only while you're working it. If the session ends before the row ships, `tasks release <id>`.
-- The issue's task stays `waiting` until every row completes, then turns `ready`. When the GitHub issue closes, claim and complete it with the closing note, strike the issue line in the root, and reply in its thread: `Closed: [issue#N](url) ✅`.
+- When every row is completed or canceled and the GitHub issue closes, claim and complete it with the closing note, strike the issue line in the root, and reply in its thread: `Closed: [issue#N](url) ✅`.
 - One issue's rows: `vercel board tasks tasks --label goal=<goal-slug> --state all`.
 
 ## Standalone to-dos
