@@ -214,7 +214,7 @@ Write each short's beats in `edit/shorts/<id>.html` (kinetic: `kinetic-beats.exa
   company page (`sub_account_id` = its organization URN), with the short's cover as `cover_url`. The owner
   adds the X link reply, the LinkedIn first comment and @-tags, the Instagram Collab invite, and the YouTube
   Short's related video (the full episode; Studio only, see section 6). List all four in the hand-off. The
-  agent can do every step except the Collab invite in Chrome once the owner says go: `references/podcast-shorts-post-steps.md`.
+  agent can do every step except the Collab invite in Chrome, without waiting for a go: `references/podcast-shorts-post-steps.md`.
 
 ## 6. What the Recoup YouTube connector can't do (Studio steps)
 

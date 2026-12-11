@@ -4,8 +4,10 @@
 after it is live: the X link reply from the company account, X likes and reposts from both the company account and the
 owner's personal account, the LinkedIn @-tags, first comment and likes, the YouTube Short's related video, and the
 Instagram Collab invite. The owner does the Collab invite in the app.
-The agent does the rest in the owner's Chrome, **one batch at a time, only after the owner says go** for the
-named clips ("do ES s4 and EN s5").
+The agent does the rest in the owner's Chrome, one batch at a time. The owner has pre-authorized every live
+short, so no "go" is needed. A scheduled job on the owner's always-on machine can run this: every 30 minutes it
+checks for clips whose posts are all live (section 1), then runs the agent in Chrome on those clips, keeps a done
+list and a skip list (a clip on the skip list is paused), and emails the owner a report after each batch.
 
 ## 1. Confirm the posts are live
 
