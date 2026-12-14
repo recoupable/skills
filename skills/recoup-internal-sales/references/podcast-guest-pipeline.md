@@ -175,7 +175,7 @@ One Letter page in the guest's language, same brand kit as the timeline: a topic
 source, the episode question as the headline, the guest line, a date / time (guest's timezone) / length /
 studio strip, a short "no script" intro, six or seven timed segments to about 30 minutes (one marked as the
 big one; each tagged *Your story* or *In the news*), a quickfire row, a "one thing to bring" card and a "how
-it works" card with the studio link. Every prompt links a public, dated source read at the page.
+it works" card with the studio link. Every prompt rests on a public, dated source read at the page, linked under it. Prompts are worded by *Writing the prompts to be read aloud* below.
 
 1. **Research** (save `research.md` beside the brief): career, company news, the guest's own words in the
    last 12 months, two or three trade-news items from the last quarter, and the tag list. Pull the guest's
@@ -194,6 +194,12 @@ it works" card with the studio link. Every prompt links a public, dated source r
    and an answer to anything the guest asked (a late start, a time zone). No consent ask, no sign-off.
    Review copy, approval, send, then close out: sent record, email log row, README status, CRM note,
    brief task completed, studio-check task.
+
+### Writing the prompts to be read aloud
+
+The host reads each prompt nearly verbatim on tape. Word every prompt by the `recoup-internal-podcast` skill's
+`references/podcast-questions.md` (setup, then one short ask last; at most two rounded numbers; something to
+push against; sources under the prompt; follow-ups in the host plan) and run its checklist before the review copy.
 
 ### Right after the recording (same day)
 

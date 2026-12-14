@@ -1,6 +1,6 @@
 ---
 name: recoup-internal-podcast
-description: 'INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal". Never use for customer-facing or artist requests. The Recoup Podcast episode, from the studio to the shorts: recording prep (the day-before camera test, what not to run during the take), post-production from the raw Restream files to an edited news-desk episode (transcripts, cut list, chapter graphics, cold open and intro, enhanced audio, assembly, captions), packaging (title, description, covers, guest photo), publishing on Spotify and YouTube, and one vertical short a day from release. Use for "edit the podcast episode", "produce <guest>''s episode from the raw files", "render the chapters", "make the podcast thumbnail", "publish the podcast to Spotify and YouTube", "cut the shorts", "prep tomorrow''s recording". Guest invites, nudges, booking, consent and the guest emails are recoup-internal-sales; deciding what our social accounts post today is recoup-internal-marketing.'
+description: 'INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal". Never use for customer-facing or artist requests. The Recoup Podcast episode, from the studio to the shorts: writing the interview questions the host reads aloud, recording prep (the day-before camera test, what not to run during the take), post-production from the raw Restream files to an edited news-desk episode (transcripts, cut list, chapter graphics, cold open and intro, enhanced audio, assembly, captions), packaging (title, description, covers, guest photo), publishing on Spotify and YouTube, and one vertical short a day from release. Use for "edit the podcast episode", "produce <guest>''s episode from the raw files", "render the chapters", "make the podcast thumbnail", "publish the podcast to Spotify and YouTube", "cut the shorts", "prep tomorrow''s recording", "write the questions for <guest>". Guest invites, nudges, booking, consent and the guest emails are recoup-internal-sales; deciding what our social accounts post today is recoup-internal-marketing.'
 ---
 
 # Recoup Internal — Podcast
@@ -18,6 +18,7 @@ charges for builds (`references/podcast-packaging.md`).
 
 | Phase | Reference | Gate before the next phase |
 |---|---|---|
+| 0. Questions | `references/podcast-questions.md` (the brief layout is the sales guest pipeline) | Owner approves the guest brief's questions, read aloud, before it goes to the guest |
 | 1. Recording prep | `references/recording-prep.md` | Host camera test at ~30 fps, or the low-fps plan agreed |
 | 2. Post-production | `references/podcast-episode.md` steps 0-12 | Owner approves the analysis, the audio rough cut, the prototype, each chapter and the assembled episode |
 | 3. Packaging | `references/podcast-packaging.md`, episode steps 13 and 15 | Owner approves title, description and both covers; the guest approves their cover photo |
@@ -57,6 +58,7 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 
 ## References
 
+- `references/podcast-questions.md` — writing the guest brief's questions to be read aloud: the rules from 195 anchor questions on six shows, the checklist, a worked example
 - `references/recording-prep.md` — the day-before studio test (frame-rate check, the phone-camera fallback), what not to run during the take, the dropout scan after
 - `references/podcast-episode.md` — raw Restream files to scheduled episode: the news-desk format, project layout, the ordered run with approval gates, enhancing only what the cut plays, assembly, publish traps
 - `references/podcast-packaging.md` — premium episode copy (title shape, description, cold open, back catalog), the cover spec, guest photo sourcing, Spotify for Creators edits
