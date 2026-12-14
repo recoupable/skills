@@ -175,7 +175,7 @@ One Letter page in the guest's language, same brand kit as the timeline: a topic
 source, the episode question as the headline, the guest line, a date / time (guest's timezone) / length /
 studio strip, a short "no script" intro, six or seven timed segments to about 30 minutes (one marked as the
 big one; each tagged *Your story* or *In the news*), a quickfire row, a "one thing to bring" card and a "how
-it works" card with the studio link. Every prompt links a public, dated source read at the page.
+it works" card with the studio link. Every prompt rests on a public, dated source read at the page, linked under it. Prompts follow *Writing the prompts to be read aloud* below.
 
 1. **Research** (save `research.md` beside the brief): career, company news, the guest's own words in the
    last 12 months, two or three trade-news items from the last quarter, and the tag list. Pull the guest's
@@ -194,6 +194,35 @@ it works" card with the studio link. Every prompt links a public, dated source r
    and an answer to anything the guest asked (a late start, a time zone). No consent ask, no sign-off.
    Review copy, approval, send, then close out: sent record, email log row, README status, CRM note,
    brief task completed, studio-check task.
+
+### Writing the prompts to be read aloud
+
+The host reads each segment's prompt nearly verbatim during the take, so every prompt is a spoken question
+first and a document second. Rules from coding 195 host questions across CNN, Bloomberg, Fox News, All-In,
+Moonshots and TBPN (2026-12; research in Business `content/podcast/reference/anchor-questions-2026-12/`):
+
+1. **Setup, then one short ask last.** One or two short sentences of setup, then a question of 12 words or
+   fewer that ends the prompt. No prompt ends on a command ("Walk us through...", "Talk about...") or a list of
+   asks. If the setup needs more than about 30 words, cut it rather than restating.
+2. **At most two numbers, rounded, as words you'd say.** "About seventeen billion", not "$17 billion+".
+   One number per sentence. The full figures go on the screen graphic or in the host plan, never stacked
+   in the question. No symbols that don't read aloud ("+", "~", "/", parentheses).
+3. **Give the guest something to push against.** Prefer the host's own read ("It feels like everything's for
+   sale."), a critic's view in someone else's mouth ("Some would say..."), or the guest's own words quoted back
+   ("You wrote that..."), over a neutral request for a summary.
+4. **End on a choice, a forecast or a plain why/what.** Either/or ("the majors, or the indies?"), "how long
+   until...", or a yes/no that invites the reason. One ask per prompt; the quick round is the only list.
+5. **Write it the way it's said.** Contractions, "you" (never the guest's title), a spoken opener where it
+   helps ("So,", "And,"), the guest's first name only at the first question. Read every prompt aloud before the
+   review copy; anything you stumble on gets rewritten.
+6. **Sources sit under the prompt, not inside it.** The prompt carries no links; a small "Sources" line under
+   it links each public, dated source the prompt relies on, so the guest can check and the host doesn't
+   read link text aloud.
+7. **Follow-ups live in the host plan.** For each segment, one or two short follow-ups (10 words or fewer:
+   yes/no, either/or, "So you're saying...?") go in the episode `plan.md`, not on the guest's page.
+
+Checklist per prompt before the review copy: words in the prompt (aim 20 to 40), words in the final ask
+(12 or fewer), numbers (2 or fewer, rounded), ends on a question mark, no link or symbol inside the prompt.
 
 ### Right after the recording (same day)
 
