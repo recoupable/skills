@@ -53,6 +53,20 @@ lockup PNG, the intro sting, the blue-sweep background) live in the operator's w
 - **No em dashes in published copy** (titles, descriptions, cards, captions).
 - **Motion follows huashu-art-motion** (installed skill) in the full episode and the shorts: real captures on
   screen, highlighter on the spoken line, numbers grown on the word. No more than 15 s of cameras only.
+- **Every card fills its card** (owner, 2026-12-15). `scripts/podcast/card_fill.py` (wired into `build.py`)
+  grows the text to fit, centres a quote between its mark and the speaker waveform, keeps the bottom padding equal
+  to the top, and adds a context animation: sourced `viz=dict(kind='bars', ...)` on any card, proportional bars on
+  money `versus` cards. Review with `python3 scripts/podcast/card_stills.py <project> <out>`: the approved stills
+  format (every card, settled frame, six per sheet), then `python3 scripts/podcast/card_balance.py <out>`, which
+  measures every quote card (gap above vs below the text, top vs bottom padding) and fails off-balance cards.
+  Shorts get the same from `scripts/podcast/shorts/fit.js`: boxed text centred both ways and grown to fill, a dashed
+  slot for everything that lands later, each scene's rows spread evenly down the stage (owner, 2026-12-16).
+- **No desktop chrome on screen.** Crop browser tabs; freeze any Dock or app bar with a `freeze` span on the
+  screen in `chapters.json` (`edit/screen_share.py`). Camera recordings can change size when a share starts;
+  `cut.py` cuts piece by piece and asserts each camera clip's length, so a frozen guest tile fails the build.
+- **Stutter pass before the chapter renders:** `python3 scripts/podcast/stutters.py <project>` lists repeats,
+  cut-off fragments, `--` self-corrections and words a cut clips; `--apply` cuts the repeats and fragments
+  (keeps emphasis doubles). Re-check card anchors after applying.
 - **Real facts on cards only.** Every figure and claim on a card is checked against the transcript and the
   source; the recorder's mishearings and the guest's on-tape corrections are listed before cards are written.
 

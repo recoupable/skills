@@ -25,6 +25,7 @@ Scripts ship alongside this skill (scripts/podcast/, templates/podcast/news-desk
 """
 import html as H
 import importlib.util
+from card_fill import FILL_CSS, FIT_JS, viz_html, viz_js
 import json
 import os
 import re
@@ -168,7 +169,7 @@ def card_html(k, c):
         body = (f'{src}<div class="cols"><div class="col a st"><div class="who mono">{e(wa)}</div><div class="v">{e(va)}</div><p>{e(pa)}</p></div>'
                 f'<div class="col b st"><div class="who mono">{e(wb)}</div><div class="v">{e(vb)}</div><p>{e(pb)}</p></div></div>{foot}')
     elif t == 'quote':
-        body = f'{src}<div class="qmark st">“</div><blockquote class="st">{c["q"]}</blockquote>{foot}'
+        body = f'{src}<div class="qmark st"><span>“</span></div><blockquote class="st">{c["q"]}</blockquote>{foot}'
     elif t == 'evidence':
         x, y, w, hh = c.get('mark', (0, 0, 0, 0))
         mark = f'<i class="mark" style="left:{x}%;top:{y}%;width:{w}%;height:{hh}%"></i>' if c.get('mark') else ''
@@ -183,6 +184,9 @@ def card_html(k, c):
         body = f'{src}{h3}<div class="chips">{chips}</div>{foot}'
     else:
         raise SystemExit(f'unknown card type {t}')
+    v = viz_html(c); body += v
+    if v:
+        cls += ' has-viz'
     if c.get('art'):
         figs = ''.join(f'<figure><img src="assets/art/{e(os.path.basename(a))}" alt=""><figcaption><b>{e(l1)}</b><span>{e(l2)}</span></figcaption></figure>'
                        for a, l1, l2 in c['art'])
@@ -288,6 +292,7 @@ def build():
             js_cards.append(f'tl.fromTo("{k} .bar i", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 2.2, ease: "power2.inOut" }}, {s + 1.0:g});')
         if cd['type'] == 'headline' and cd.get('stamp'):
             js_cards.append(f'tl.fromTo("{k} .stamp", {{ scale: 0, rotation: -30 }}, {{ scale: 1, rotation: 8, duration: .6, ease: "back.out(2)" }}, {s + 0.9:g});')
+        js_cards += viz_js(k, cd, s, en)
         js_cards.append(f'tl.to("{k}", {{ opacity: 0, y: -30, duration: .3, ease: "power2.in" }}, {en - 0.3:g});')
     js_lts = []
     for lt in lts:
@@ -297,7 +302,7 @@ def build():
         js_lts.append(f'tl.to("#{lt["_id"]}", {{ x: {dx // 2}, opacity: 0, duration: .4, ease: "power2.in" }}, {lt["_e"] - 0.4:g});')
     js_shots = '\n  '.join(f'shot("{k}", {t:g});' for t, k in shots)
 
-    out = open(TEMPLATE).read().replace('</style>', ART_CSS + '</style>', 1)
+    out = open(TEMPLATE).read().replace('</style>', ART_CSS + FILL_CSS + '</style>', 1)
     if EP.get('layout', 'guest_focus') == 'guest_focus':
         out2 = re.sub(r'A: \{ g: \{[^}]*\}, h: \{[^}]*\} \},', GUEST_FOCUS_A, out, count=1)
         out2 = out2.replace('tl.to(REG, { opacity: kind === "A" ? 1 : 0, duration: .35 }', 'tl.to(REG, { opacity: 0, duration: .35 }')
@@ -306,7 +311,7 @@ def build():
     for k, v in {'{{TITLE}}': f'Recoup Podcast: {e(EP["guest"]["name"])}, {c["num"]} {title}', '{{DUR}}': f'{D:g}',
                  '{{CHAPTER_LABEL}}': f'{c["num"]} · {title}', '{{CHAPTER_NUM}}': c['num'], '{{CHAPTER_TITLE}}': title,
                  '{{CH_END}}': f'{CH_END:g}', '{{CARDS}}': cards_html, '{{LOWER_THIRDS}}': lt_html, '{{TICKER}}': ticker,
-                 '{{SPEAK}}': json.dumps(sp), '{{SHOTS}}': js_shots, '{{JS_CARDS}}': '\n  '.join(js_cards),
+                 '{{SPEAK}}': json.dumps(sp), '{{SHOTS}}': js_shots, '{{JS_CARDS}}': FIT_JS + '\n  '.join(js_cards),
                  '{{JS_LTS}}': '\n  '.join(js_lts), '{{GHOST}}': e(EP.get('ghost', 'RIGHTS × AI')),
                  '{{GUEST_NAME}}': e(EP['guest']['name']), '{{HOST_NAME}}': e(EP['host']['name'])}.items():
         out = out.replace(k, v)
