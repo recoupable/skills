@@ -129,6 +129,8 @@ has no contrast without it):
   failed this). Crop each print to the sentence that matters, ~900-940 px wide so rendered text is >= ~30 px,
   centre the composition, tags/stamps 40-50 px in the lower band; no empty band taller than ~150 px. Never
   repaint a capture's text; a crop that ends mid-sentence is fine.
+- **Symmetry, both ways** (owner, 2026-12-16): text in a box sits centred, never against its left edge, and every
+  scene is balanced top to bottom. An empty band that nothing fills reads as something about to fly in.
 - **Measure, don't eyeball, annotation positions**: snapshot the frame, overlay a grid, and centre the circle
   on its target (the owner caught a circle that missed the price by ~30 px).
 - **A new look gets three directions first**: three stills of the same moments, different compositions, owner
@@ -140,6 +142,11 @@ Write each short's beats in `edit/shorts/<id>.html` (kinetic: `kinetic-beats.exa
 `beats.example.html`, both in `templates/podcast/shorts/`):
 `<!--ANCHORS {...}-->`, then `<!--CSS-->`, `<!--HTML-->`, `<!--JS-->`. JS defines
 `SC = [[selector, start, end], ...]`; contiguous scenes form one beat.
+Paste `scripts/podcast/shorts/fit.js` into the JS between `// FIT-BEGIN` and `// FIT-END`. It moves each card
+onto its dashed placeholder, gives every card, chip and pill without one a dashed slot (nothing lands in bare
+space), centres every boxed line both ways (balanced lines, grown to fill the box), grows a scene's few boxes,
+quote cards included, into spare height up to twice as tall, and spreads the rows evenly between the stage top
+and its `*-src` line. Never set `align-items: flex-start` or left-only padding on a box.
 
 - **Anchor every reveal to a transcript phrase**, never a timecode (`"name": ["g", "phrase", raw_after]`,
   `@name` in JS; `_end` names anchor to the phrase's last word). Trims then never desync a beat.
@@ -181,6 +188,9 @@ Write each short's beats in `edit/shorts/<id>.html` (kinetic: `kinetic-beats.exa
    - a. **Frame-0 strip**: every short's frame 0 side by side (`ffmpeg -frames:v 1` each, then `hstack`). The
      print or cover is centred and fills the stage, no text bleeds off an edge, the frame shows the title's
      idea, no fade. Reviewers have missed an edge bleed and an off-centre cover that only the strip caught.
+   - a2. **Balance sheet**: a 2 s contact sheet of the stage (`fps=1/2,crop=1080:1270:0:0,scale=216:254,tile=8x3`) per
+     short, read by a reviewer for symmetry only: boxed text centred both ways, rows spread evenly to the source
+     line, no empty band over ~150 px that nothing fills. The owner caught all of these by eye on 2026-12-16.
    - b. **Scribe** on the first ~12 s of the MP4 (`ELEVENLABS_API_KEY`, `model_id=scribe_v1`): when the lean is
      spoken, no splice fragments, first word within 0.1 s.
    - c. **0.5 s contact sheet** (`fps=2,scale=180:-1,tile=11x8`) plus strips at the snapback and at each splice:

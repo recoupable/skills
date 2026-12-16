@@ -44,13 +44,27 @@ for who in ([] if AUDIO_ONLY else ['guest', 'host']):
     src = os.path.join(PROJ, f'raw/{who}-video.mkv'); shift = 0.0
     if who == 'host' and os.path.exists(FIXED):
         src, shift = FIXED, FIXED_T0      # fixed file: t = raw - FIXED_T0, constant 30 fps
-    f = []
+    # One ffmpeg per piece, then a stream-copy concat. A camera recording can change size mid-file (Riverside drops
+    # to 327x184 when a screen share starts); one graph that trims [0:v] many times ends the output at the first
+    # piece after that change (three chapters of one episode, 2026-12-15). -copyts keeps source timestamps for trim.
+    # Each piece gets an exact frame count from the running total, so per-piece rounding never accumulates
+    # into lip-sync drift (35 stutter cuts drifted ch08 by 0.67 s, 2026-12-15).
+    segs, cum = [], 0.0
     for i, p in enumerate(P):
-        a = p.get('video_from', p['in']) + off[who] - shift; d = p['out'] - p['in']
-        f.append(f"[0:v]trim=start={a:.3f}:duration={d:.3f},setpts=PTS-STARTPTS,fps=30,scale=896:504,setsar=1[v{i}]")
-    f.append(''.join(f'[v{i}]' for i in range(len(P))) + f"concat=n={len(P)}:v=1:a=0[v]")
-    run(['-i', src, '-filter_complex', ';'.join(f), '-map', '[v]', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium',
-         '-pix_fmt', 'yuv420p', f'{out}/{who}.mp4'])
+        a = p.get('video_from', p['in']) + off[who] - shift; d = p['out'] - p['in']; seg = f'{out}/{who}-{i:03d}.mp4'
+        frames = round((cum + d) * 30) - round(cum * 30); cum += d
+        run(['-ss', f'{max(a - 5, 0):.3f}', '-copyts', '-i', src, '-frames:v', str(frames), '-vf',
+             f'trim=start={a:.3f}:duration={d + 0.5:.3f},setpts=PTS-STARTPTS,fps=30,tpad=stop_mode=clone:stop_duration=1,scale=896:504,setsar=1', '-an',
+             '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', seg])
+        segs.append(seg)
+    open(f'{out}/{who}-list.txt', 'w').write(''.join(f"file '{s}'\n" for s in segs))
+    run(['-f', 'concat', '-safe', '0', '-i', f'{out}/{who}-list.txt', '-c', 'copy', f'{out}/{who}.mp4'])
+    for s in segs + [f'{out}/{who}-list.txt']:
+        os.remove(s)
+    got = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{out}/{who}.mp4'],
+                               capture_output=True, text=True).stdout)
+    want = sum(p['out'] - p['in'] for p in P)
+    assert abs(got - want) < 0.1, f'{CID} {who}.mp4 is {got:.2f}s, cut is {want:.2f}s'
 
 
 def mutes(p, key):
