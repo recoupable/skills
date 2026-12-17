@@ -4,6 +4,8 @@
 // Uses the podcast runner's SDK install and base snapshot (references/podcast-sandbox.md, one-time setup).
 // --full renders silent, muxes comp/assets/mix.m4a unchanged (it is already at loudness), and pulls back
 // video.mp4, a 16-frame video_sheet.jpg and cover.png (the frame at 0.6 s).
+// --audio-from <kinetic export .mp4>: take the twin's audio from the approved kinetic short instead (loudness pass
+// and last-word fade included), trimmed in the sandbox to the comp's duration so the kinetic end card is left off.
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import { pathToFileURL } from "node:url";
@@ -13,6 +15,8 @@ const { snapshotId, hyperframes: HF } = JSON.parse(fs.readFileSync(path.join(os.
 const auth = { token: process.env.VERCEL_TOKEN, teamId: process.env.VERCEL_TEAM_ID, projectId: process.env.VERCEL_PROJECT_ID };
 const full = process.argv.includes("--full");
 const hi = process.argv.indexOf("--hfsnap"); const snaps = hi > 0 ? process.argv[hi + 1] : "";
+const ai = process.argv.indexOf("--audio-from"); const audioFrom = ai > 0 ? process.argv[ai + 1] : "";
+const dur = +fs.readFileSync("comp/index.html", "utf8").match(/data-duration="([\d.]+)"/)[1];
 const t0 = Date.now(), log = (m) => console.log(`[${((Date.now() - t0) / 1000).toFixed(0).padStart(4)}s] ${m}`);
 const tar = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "stick-")), "run.tgz");
 execFileSync("tar", ["--no-xattrs", "-czf", tar, "comp", "gen/sheet.py"]);
@@ -27,8 +31,9 @@ async function sh(script, sudo = false, tail = 12) {
 }
 const pull = async (f, to = f) => { const ok = await sbx.downloadFile({ path: `/work/run/${f}` }, { path: path.resolve(to) }, { mkdirRecursive: true }); if (!ok) throw new Error(`no ${f}`); log(`pulled ${to}`); };
 try {
-  await sbx.writeFiles([{ path: "/work/run.tgz", content: fs.readFileSync(tar) }]);
+  await sbx.writeFiles([{ path: "/work/run.tgz", content: fs.readFileSync(tar) }, ...(audioFrom ? [{ path: "/work/source.mp4", content: fs.readFileSync(audioFrom) }] : [])]);
   await sh("mkdir -p /work/run && tar -xzf /work/run.tgz -C /work/run && chmod -R a+rwX /work && (python3 -c 'import PIL' 2>/dev/null || python3 -m pip install -q pillow 2>&1 | tail -1)", true);
+  if (audioFrom) await sh(`cd /work/run && ffmpeg -v error -y -i /work/source.mp4 -vn -t ${dur} -c:a copy comp/assets/mix.m4a && ffprobe -v error -show_entries format=duration -of csv=p=0 comp/assets/mix.m4a`);
   if (snaps) {
     await sh(`cd /work/run/comp && npx --yes ${HF} snapshot --at ${snaps} -o /work/run/hfsnap 2>&1 | tail -2; cd /work/run && mkdir -p hs qa && i=0; for f in $(ls hfsnap/*.png | sort -V); do cp "$f" hs/snap_$(printf %02d $i).png; i=$((i+1)); done; python3 gen/sheet.py qa/snaps.jpg hs/snap_*.png`, false, 6);
     await pull("qa/snaps.jpg");

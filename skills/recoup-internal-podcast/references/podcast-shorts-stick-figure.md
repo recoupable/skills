@@ -71,12 +71,16 @@ Scenery may pass behind the caption: tower windows, a dotted path, the post of t
 
 ## 2. Build (one folder per short, outside this skill)
 
-1. **Audio, identical to the kinetic short.** Take the track from the approved kinetic export. Its loudness
-   pass and last-word fade are already in it:
-   `ffmpeg -i exports/shorts/<slug>.mp4 -vn -c:a copy <clip>/mix.m4a`.
+1. **Audio, identical to the kinetic short.** Take the track from the approved kinetic export, which already
+   has the loudness pass (about -14 LUFS) and the last-word fade. The kinetic export ends on a silent end
+   card, about 5 to 6 s long. The twin leaves it off, so at the full render pass
+   `--audio-from exports/shorts/<slug>.mp4`: the sandbox trims that track to the comp's duration (the short's
+   `length_s`). Don't use the comp's pre-loudness `mix.m4a`; on 2026-12-16 it came out 2 dB quieter than the
+   kinetic post.
    Word timings: map `edit/transcripts/guest.json` words through the short's pieces in `edit/shorts.json`
    onto the short's own timeline, as `[[start, end, word], ...]`.
-2. **Scaffold.** Run `templates/podcast/shorts/stick-figure/new-clip.sh <project>/edit/stick/<id> <mix.m4a>`.
+2. **Scaffold.** Run `templates/podcast/shorts/stick-figure/new-clip.sh <project>/edit/stick/<id> <short's comp mix.m4a>`
+   (used only for previews).
    It copies the kit, the Sandbox runner, the contact-sheet script and the fonts, plus a starter
    `beats.example.mjs` (a synthetic three-beat line) and its `words.example.json`.
 3. **Beat sheet, in `gen/beats.mjs`.**
@@ -94,8 +98,9 @@ Scenery may pass behind the caption: tower windows, a dotted path, the post of t
 
 ## 3. Render and QC (Vercel Sandbox only)
 
-`node --env-file=<env> gen/render.mjs --hfsnap <times>` takes snapshots; `--full` renders, muxes the audio
-unchanged, and pulls back `video.mp4`, `video_sheet.jpg` and `cover.png`. About 1 minute either way.
+`node --env-file=<env> gen/render.mjs --hfsnap <times>` takes snapshots. `--full --audio-from <kinetic export>`
+renders, muxes the kinetic audio unchanged, and pulls back `video.mp4`, `video_sheet.jpg` and `cover.png`.
+About 1 minute either way.
 
 1. **Snapshot sheet at every caption's midpoint**, before any render. Check that:
    - each caption reads cleanly, and no chip or paper sits in the caption band or under the shade;
@@ -103,8 +108,9 @@ unchanged, and pulls back `video.mp4`, `video_sheet.jpg` and `cover.png`. About 
    - no prop or chip extends below 1600 or into the right 150 px of the lower half;
    - frame 0 is a complete picture;
    - no scene has a large empty area.
-2. **Full render**, then read the 16-frame `video_sheet.jpg`. Check with `ffprobe` that the duration matches
-   the kinetic short and that the file has an audio stream.
+2. **Full render**, then read the 16-frame `video_sheet.jpg`. Check that the file has an audio stream, that its
+   duration is the short's `length_s`, and that its integrated loudness is within 0.5 LU of the kinetic
+   export's (ffmpeg `ebur128`).
 3. The QC rungs from `podcast-shorts.md` section 4 that apply: claims against `<id>.facts.md`, verbatim
    captions, no dashes, frame 0.
 4. **The first twin of an episode goes to the owner as a prototype.** The rest follow once it is approved.
