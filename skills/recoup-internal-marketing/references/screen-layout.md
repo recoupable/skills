@@ -36,7 +36,7 @@ It is the layout half of the checklist; `hooks.md` owns what the hook says.
 | Top margin, no-go | 0 to 210 (top 11%) | full width | Nothing that must be read (status bar, Reels header) |
 | Headline box | 225 to 410 (12 to 21%) | 290 to 790 | Hook title / on-screen headline, short, centred |
 | Eye line | 620 to 715 (32 to 37%) | full width | The speaker's eyes. Not at 21%: he marks that red as wrong |
-| Caption band | 980 to 1115 (51 to 58%) | 140 to 920 | Open captions, one line, centred |
+| Caption band | 980 to 1115 (51 to 58%) | 150 to 930 | Open captions, one line, centred |
 | Visual box | 1160 to 1580 (60 to 82%) | 150 to 920 | Images, b-roll, screenshots, props, charts |
 | Bottom no-go | 1600 to 1920 (bottom 17%) | full width | Platform UI: handle, caption, audio label |
 | Right no-go | 900 to 1920 (lower half) | 930 to 1080 (right 14%) | Like / comment / share icon column |
@@ -50,6 +50,10 @@ borrows another's.
 - **Placement: just below the centre (51 to 58%)**, under the chin, over the chest. That is where the
   eye already is after reading the face, and it is clear of every platform overlay.
 - **Style:** white bold sans, thin dark outline for contrast, **no box**, no karaoke highlight.
+- **Over busy scenery** (lit windows, patterns), add a feathered dark shade behind each caption: a
+  radial gradient from 0.8 black at the centre to 0, sized to the text plus ~110 px each side and
+  ~60 px above and below, fading in and out with the caption. It reads as shade, not a box. Owner
+  approved 2026-12-16 after captions over lit building windows were hard to read.
 - **Size and length:** 1 to 3 words per card ("have it here", "never put", "your images",
   "anywhere here", "instead", "put them here"). The card swaps on every short phrase, so a single line
   never wraps.
@@ -73,14 +77,16 @@ borrows another's.
 ## 4. Applying it to our builds
 
 - **QC each frame against the zone table**: caption inside 980 to 1115, nothing readable below 1600
-  or right of 930 in the lower half, headline inside 225 to 410. The `hyperframes snapshot` still
-  sheet is enough to check; no render needed.
+  or right of 930 in the lower half, headline inside 225 to 410. Check the `hyperframes snapshot`
+  still sheet before rendering, then check frames from the finished render as usual.
 - **Flagged conflict, owner to rule:** `video-pipeline.md` → *Captions and the safe zone* puts
   captions at y 1300 to 1480 in an ink pill. That sits in this reference's *visual box*, and its
   lower edge gets within ~120 px of the bottom no-go. It is also a different framing: that rule was
   written for LinkedIn's 4:5 crop (y 285 to 1635), which the 980 to 1115 band also satisfies.
 - **Scene-led formats** (stick-figure, faceless explainer): there's no face, so the scene's focal
   object takes the eye-line slot (32 to 37%), the caption keeps its 51 to 58% band over the scene,
-  and secondary props go in the visual box. The stick-figure reference we copied puts its captions
-  in a black band at ~78%. That works on Instagram but conflicts with this layout. A/B test it rather
-  than assuming.
+  and secondary props go in the visual box. Decided 2026-12-16 by an owner A/B on a stick-figure
+  prototype: captions at 51 to 58% beat a black caption band at ~78% (the stick-figure reference's own
+  layout). Move the ground line down to ~1580 so the only black band is the bottom no-go, keep every
+  chip and label out of the caption band, and let scenery (buildings, posts, paths) pass behind the
+  caption with the shade above.
