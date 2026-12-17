@@ -23,13 +23,19 @@ to run it the same way.
 | 9. Delivered | Testimonial request and a post-mortem in the private guest folder. After three paid, completed, reviewed builds, review the rate. | unchanged |
 | No reply after 3 touches, or a decline | Close it honestly. | `Lost`, `lost_reason` set |
 
+**Where qualified leads come from** (ranked on the 2026-12-17 sourcing run). 1. Catalog deal news:
+a monthly deal-roundup newsletter plus the trade-press articles it links; the articles name both
+sides of each deal and quote them, so the hook and the role are verified together. 2. Adjacent
+podcasts' guest lists; check who runs the show first, since a competitor's show is not a friendly
+route. 3. Conference speaker lists, but only once the year's lineup is published (usually from
+mid-January). Check every name against the pipeline and the guest folders before scoring.
+
 No new stages, no new list; a guest is an agency lead with a different first touch. This
 file is public: no names, emails, deal terms, price figures or the exclusion list here.
 
 ### The invite
 
-40 to 75 words: one real reason for writing, one sentence about the show, one specific
-question. The hook is the only line that takes research; everything else is written fresh
+40 to 75 words: one real reason for writing, then a plain ask to come on the show. The hook is the only line that takes research; everything else is written fresh
 for each guest. Operator rulings from the 2026-09-22 run (five rounds of review copies)
 are marked; treat them as defects to check before every review copy, not style tips.
 
@@ -39,11 +45,10 @@ Subject: Interview request: {{topic, a few lowercase words}}
 Hi {{first_name}},
 
 {{HOOK: the specific thing they said or did about AI in their business. The phrase that
-names the source ("your transparency report", "told Billboard") links to it.}} {{One
-question about it that only they can answer.}}
+names the source ("your transparency report", "told Billboard") links to it.}}
 
-I host the Recoup Podcast, 14k YouTube subscribers. {{A plain ask, worded differently
-from every other email in the batch.}}
+I'd love to have you on the Recoup Podcast to talk about {{the topic, in plain words}}.
+Do you have 45 minutes in {{month}}?
 ```
 
 Checklist before any review copy leaves (each one was a real defect on 2026-09-22):
@@ -54,7 +59,7 @@ Checklist before any review copy leaves (each one was a real defect on 2026-09-2
    above it is redundant. Every guest email, review copies included, ends with that footer:
    `templates/email-signature/` (see "The house footer" below).
 3. **No stock close.** "Up for it?" and its cousins ("worth it?", "still open to it?") read
-   as automation, worse when repeated across a batch. End on the specific question or a
+   as automation, worse when repeated across a batch. End on a
    plain ask that no other email in the batch uses.
 4. **Run the whole `unslop` skill, including its final self-audit ("what makes this
    obviously AI-generated?"), per draft and across the batch.** No sentence may appear in
@@ -62,7 +67,11 @@ Checklist before any review copy leaves (each one was a real defect on 2026-09-2
    unverifiable claims ("nobody talks about this"), flattery ("so you'd know") and invented
    reactions ("the line I keep thinking about"). Never record "unslop: done" unless the
    self-audit happened.
-5. **Link the source.** Any piece the body mentions (a post, report, column, interview)
+5. **No crafted interview question and no audience line.** A question written to sound
+   insightful ("When you take a legacy catalog to buyers, what decides the price?") and a
+   line about who would listen ("Catalog owners would listen to that one.") both read as
+   AI-written (operator ruling 2026-12-17). State the fact, then the plain ask above.
+6. **Link the source.** Any piece the body mentions (a post, report, column, interview)
    carries a hyperlink to it on the phrase that names it; the plain-text part prints the
    URL after the phrase. Open every URL before the review copy.
 
@@ -102,7 +111,7 @@ Silence after 5 business days gets one nudge, sent as a reply in the invite's th
 - **Link one reference episode** if the invite didn't: a past episode in their language or
   on a close topic, `utm_medium=nudge`. Open it before the review copy.
 - **Close with a plain time ask**, e.g. "What's your availability?". Still no booking link.
-- **Re-run checklist items 2 to 5 on the draft before the review copy**: no sign-off, no
+- **Re-run checklist items 2 to 6 on the draft before the review copy**: no sign-off, no
   stock close ("Up for it?", "Still open to it?"), the full unslop self-audit, every link
   opened.
 Nudges drafted and never sent are the common failure: check for them at the start of
