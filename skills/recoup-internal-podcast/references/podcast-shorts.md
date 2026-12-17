@@ -55,6 +55,9 @@ approved before building anything.
 
 ## 2. Format: KINETIC (default since 2026-10-25), HYBRID as fallback
 
+**Stick-figure twin (A/B, since 2026-12-16):** each approved kinetic short can also run as a stick-figure
+explainer on the same audio, posted the same day: `references/podcast-shorts-stick-figure.md`.
+
 A 2026-10-25 prototype compared three directions as full renders: kinetic split, a faster hybrid, a carousel
 video; the owner approved **kinetic**. Set `"template": "kinetic", "caption_words": 1` per short. Worked beats:
 `templates/podcast/shorts/kinetic-beats.example.html` with its `shorts.example.json` entry. **What good looks
