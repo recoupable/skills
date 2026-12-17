@@ -192,6 +192,9 @@ at `1.0`.
 
 ### Captions and the safe zone
 
+Zone map for every element (headline, eye line, caption band, visual box, platform no-go areas):
+`screen-layout.md`. Where it conflicts with the caption height below, the owner rules.
+
 Burn in captions for every VO line (roughly 12% more watch time, 80% higher completion, most feed
 viewers are sound-off). Time them from the audio's word timings, not from the plan.
 

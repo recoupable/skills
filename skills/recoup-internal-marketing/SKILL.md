@@ -234,6 +234,7 @@ build and schedule it with that skill.
 - `references/conversion.md` — tagged CTA links, the capture chain, the attributed-visits pull
 - `references/publish-verify.md` — the pre-publish gate, post-publish verification, platform traps
 - `references/video-pipeline.md` — the shared build recipe: scaffold, rebuilt UI panels, captions, lip-synced VO over a still, render, frame QC
+- `references/screen-layout.md` — the 9:16 zone map: headline, eye line, caption band, visual box, platform no-go areas; frame QC against it
 - `references/voice.md` — model vs voice vs delivery, the bake-off, audio tags, loudness
 - `references/seedance.md` — Seedance 2.5 for stylized casts: constraints, the fal call, prompt doctrine, run log
 - `references/seedance-examples.md` — every Seedance 2.5 example prompt we have, verbatim and sourced
