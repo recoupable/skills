@@ -15,6 +15,7 @@ and handoffs are owned by `SKILL.md`.
 | A two-person conversation / talking-head ad with real dialogue | **FaceTime call** | `recoup-internal-video-grok-1-5-imagine-facetime` |
 | Teach a **process** in ~30s: what we shipped or learned this week, a presenter to camera | **Builder Diary short** (Style I, the weekly default): Jenny hook → 3 animated product steps → output → Jenny CTA | Clone `content/builder-diary-week/`; `SKILL.md` → Step 4 |
 | Explain a **method** at length (a 2-minute recipe walk) | **Recipe / BTS artifact walk** (Style E/H) | Clone the reference project |
+| Teach **catalog rights holders** one idea, no presenter, no pitch | **Catalog explainer** (45 s 3D object film, comment ending) | `references/catalog-explainer.md` |
 | Captions or graphic overlays onto existing footage | hyperframes caption / overlay workflows | `embedded-captions`, `talking-head-recut` |
 | A **live-action beat we could never shoot** (B-roll, a person in a place doing one thing) | **Generated plate** on `minimax/h3-max/text-to-video` | `references/video-pipeline.md` → *B-roll*. Seedance plates read as stock to the owner (09-27); keep Seedance for stylized casts |
 | **Recreate a trend**: a known performance clip with a new cast (the "Hotel Lobby" swap) | **Character-swap edit** (source clip + 3 references per person → reAPI Seedance 2.5 `edit` → original audio restored) | `references/character-swap-edit.md`, `scripts/reapi-edit.sh`. Real faces allowed on reAPI, not fal; heads of state refused. Owner approves the reference sheet before any credit |
@@ -23,8 +24,6 @@ and handoffs are owned by `SKILL.md`.
 
 **Concrete beats stylish for a feature or product announcement:** show the real interface and the
 real change; the ruling and the head-to-head are in the account's `VIDEO-STYLES.md`.
-
-A format with no skill yet is built from its reference project: clone it, never rebuild from scratch.
 
 ## The third act of a shipped-feature film (2026-08-11)
 
