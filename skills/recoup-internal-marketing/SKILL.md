@@ -166,8 +166,8 @@ the post's promise (2026-07-30: every CTA in a four-platform slate resolved fine
 homepage with zero trials in eight weeks). Declare at publish time: visits readable by
 `utm_campaign`; signup join unreadable (row 29). Write it into `posts-log.md` then, not at the re-pull.
 
-**The CTA is a direct tagged link, never a comment-gate:** tried twice, zero leads both times. Tag
-per `references/conversion.md`.
+**The CTA is a direct tagged link, never a comment-gate** (tried twice, zero leads), tagged per
+`references/conversion.md`. Owner exception, 2026-12-19: `references/catalog-explainer.md` ends on a comment.
 
 **LinkedIn: educator videos go to the personal profile through Opus, link in the body**; films still
 get an image card. The 09-21 → 10-04 slates are the tagged test against the June image posts; rewrite
@@ -242,5 +242,6 @@ build and schedule it with that skill.
 - `references/character-sheet.md` — building a recurring on-camera character: identity bake-off, the deterministic sheet, body changes, the voice, the guide
 - `references/opus.md` — scheduling a slate through OpusClip: import with captions off, the manifest, per-platform body rules, pre-flight, `post list` as the only truth, teaser slates
 - `scripts/gen-voice.py`, `scripts/opus-import.mjs`, `scripts/opus-schedule.mjs` — the templates those references describe
-- `references/character-swap-edit.md` — recreating a trend by swapping the cast of a real performance clip (reAPI Seedance 2.5 edit): casting limits, the 3-reference rule, hosting, QC; script `scripts/reapi-edit.sh`
+- `references/character-swap-edit.md` — recreating a trend by swapping the cast of a real clip; script `scripts/reapi-edit.sh`
+- `references/catalog-explainer.md` — 45 s 3D object film for rights holders, comment ending
 - **artist music video** lives in the separate `recoup-music-video` skill. Route there; do not rebuild the pipeline here.
