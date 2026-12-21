@@ -166,7 +166,7 @@ the post's promise (2026-07-30: every CTA in a four-platform slate resolved fine
 homepage with zero trials in eight weeks). Declare at publish time: visits readable by
 `utm_campaign`; signup join unreadable (row 29). Write it into `posts-log.md` then, not at the re-pull.
 
-**The CTA is a direct tagged link, never a comment-gate:** tried twice, zero leads both times. Tag
+**The CTA is a direct tagged link, never a comment-gate:** tried three times, zero leads every time (the third, 2026-12, drew no keyword comments in about 6,300 views). Tag
 per `references/conversion.md`.
 
 **LinkedIn: educator videos go to the personal profile through Opus, link in the body**; films still
