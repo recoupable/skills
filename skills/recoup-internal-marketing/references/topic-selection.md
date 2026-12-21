@@ -106,15 +106,18 @@ carrying a real artist's name carries only real, verified numbers.
 
 ## Explainer topics: stakes beat arithmetic (2026-12-21)
 
-From seven 65-second "what if" money explainers on our own channels, ranked by Instagram views and average
-watch time. Seven is a small batch, so use these as leads and re-check them against the next one.
+From seven 65-second "what if" money explainers posted 2026-12-15 to 12-21 on our own channels. Source:
+Instagram Insights via `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` (`views` for ranking, `ig_reels_avg_watch_time` for
+retention), read 2026-12-21. Insights views are not public play counts. Seven is a small batch, so use
+these as leads and re-check them against the next one.
 
 - **Pick a topic where something happens TO the viewer.** They get sued, lose the money, or someone takes
   their cut. The top three all turned on a loss like that (an uncleared sample, an advance repaid from
   your slice, a cover whose ad money goes to the publisher). The bottom two asked "how much does X pay",
   royalty arithmetic the viewer has seen before.
 - **Put a named, real case in the middle.** A court ruling, a famous deal, a quote. All of the top three had
-  one; the bottom three had none.
+  one; the bottom three had none. A real case carries the same bar as any real number: source it from
+  the ruling, filing or major press and verify it before it goes in the script.
 - **Cap the mechanics at two rates or royalty types.** The worst video named four in its first 35 seconds.
   Its average watch time was 4.9 s, against about 28 to 30 s for the best.
 - **End on a choice the viewer can act on.** The only video that earned saves ended on "get a license or
