@@ -166,7 +166,7 @@ the post's promise (2026-07-30: every CTA in a four-platform slate resolved fine
 homepage with zero trials in eight weeks). Declare at publish time: visits readable by
 `utm_campaign`; signup join unreadable (row 29). Write it into `posts-log.md` then, not at the re-pull.
 
-**The CTA is a direct tagged link, never a comment-gate:** comment-gated CTAs were tried three times and produced zero leads each time (the third, a 2026-12 explainer series, drew no keyword comments in about 6,300 views). Tag
+**The default CTA is a direct tagged link.** Comment-gated CTAs were tried three times and produced zero leads each time; the third, a 2026-12 explainer series, drew no keyword comments in about 6,300 views. Exception (owner ruling 2026-12-21): explainer series may ask for a comment keyword in the caption, never on screen, written to the models in `references/reference-accounts.md`. Tag
 per `references/conversion.md`.
 
 **LinkedIn: educator videos go to the personal profile through Opus, link in the body**; films still
@@ -235,6 +235,7 @@ build and schedule it with that skill.
 - `references/publish-verify.md` — the pre-publish gate, post-publish verification, platform traps
 - `references/video-pipeline.md` — the shared build recipe: scaffold, rebuilt UI panels, captions, lip-synced VO over a still, render, frame QC
 - `references/screen-layout.md` — the 9:16 zone map: headline, eye line, caption band, visual box, platform no-go areas; frame QC against it
+- `references/reference-accounts.md` — accounts to study before building: keyword-comment caption CTAs that draw comments, and the format and layout references
 - `references/voice.md` — model vs voice vs delivery, the bake-off, audio tags, loudness
 - `references/seedance.md` — Seedance 2.5 for stylized casts: constraints, the fal call, prompt doctrine, run log
 - `references/seedance-examples.md` — every Seedance 2.5 example prompt we have, verbatim and sourced
