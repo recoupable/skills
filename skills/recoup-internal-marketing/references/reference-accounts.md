@@ -19,11 +19,11 @@ What separates these from weak keyword CTAs:
   such as @symphonicdistro's "Comment music and we will send you the watch link!" drew 12 comments
   against 70 likes. Our own "Comment BILLION and we'll send you the full story" drew none.
 - **The caption is worth reading before the offer.** It has a hook line, numbered points and a share line.
-- **The keyword appears once, in quotes, in first person** ("I'll send it to you").
+- **The keyword appears once, with a first-person promise** ("I'll send it to you"). Two of the three quote it; we quote it so it stands out.
 
 ## Video format and layout
 
 | Account | What to copy | Where we wrote it up |
 |---|---|---|
-| [@itsfinancialeducation](https://www.instagram.com/itsfinancialeducation/) | Stick-figure explainer grammar: flat scenes, one idea per beat, short caption chunks | `recoup-internal-podcast` → `references/podcast-shorts-stick-figure.md` |
+| [@itsfinancialeducation](https://www.instagram.com/itsfinancialeducation/) | Stick-figure explainer grammar: flat scenes with one idea per beat, a single plain-language caption line of 1 to 4 words, and numbers shown as one big figure on a card | This table |
 | [@robertmckeaveney](https://www.instagram.com/reels/Dg6x99WzwX5/) | The 9:16 zone map: headline, eye line, caption band, visual box, platform no-go areas | `references/screen-layout.md` |

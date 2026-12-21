@@ -166,7 +166,7 @@ the post's promise (2026-07-30: every CTA in a four-platform slate resolved fine
 homepage with zero trials in eight weeks). Declare at publish time: visits readable by
 `utm_campaign`; signup join unreadable (row 29). Write it into `posts-log.md` then, not at the re-pull.
 
-**The default CTA is a direct tagged link.** Comment-gated CTAs were tried three times and produced zero leads each time; the third, a 2026-12 explainer series, drew no keyword comments in about 6,300 views. Exception (owner ruling 2026-12-21): explainer series may ask for a comment keyword in the caption, never on screen, written to the models in `references/reference-accounts.md`. Tag
+**The default CTA is a direct tagged link.** Comment-gated CTAs were tried three times and produced zero leads each time; the third, a 2026-12 explainer series, drew no keyword comments in about 6,300 views. Exception (owner ruling 2026-12-21): an explainer series may ask for a comment keyword in the caption on all four platforms (Instagram, X, YouTube, LinkedIn), never on screen. Model the caption on the examples in `references/reference-accounts.md`. The workspace autopost sweeps each post's comments for the keyword and sends the two DMs: the comment link, then the story link. Tag
 per `references/conversion.md`.
 
 **LinkedIn: educator videos go to the personal profile through Opus, link in the body**; films still
