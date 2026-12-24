@@ -234,7 +234,8 @@ build and schedule it with that skill.
 - `references/conversion.md` — tagged CTA links, the capture chain, the attributed-visits pull
 - `references/publish-verify.md` — the pre-publish gate, post-publish verification, platform traps
 - `references/video-pipeline.md` — the shared build recipe: scaffold, rebuilt UI panels, captions, lip-synced VO over a still, render, frame QC
-- `references/pov-film.md` — "The world through the eyes of [object]": 15s photoreal 3D film; starter project in `templates/pov-film/`
+- `references/pov-film.md` — "The world through the eyes of [object]": 15s photoreal 3D film that follows one object through a real workflow; starter project in `templates/pov-film/`
+- `references/pov-film-topics.md` — POV film topics the owner approved or dropped, and why; read before proposing one
 - `references/screen-layout.md` — the 9:16 zone map: headline, eye line, caption band, visual box, platform no-go areas; frame QC against it
 - `references/reference-accounts.md` — accounts to study before building: keyword-comment caption CTAs that draw comments, and the format and layout references
 - `references/voice.md` — model vs voice vs delivery, the bake-off, audio tags, loudness
