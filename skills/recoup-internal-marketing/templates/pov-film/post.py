@@ -6,10 +6,12 @@ except ImportError: sys.exit('needs numpy and pillow: pip3 install numpy pillow'
 W, H = 1080, 1920; y, x = np.mgrid[0:H, 0:W].astype(np.float32); X, Y = (x - W / 2) / (W / 2), (y - H / 2) / (H / 2)
 g = np.random.default_rng(5); MOTE = g.uniform(-1, 1, (70, 3)); MS = g.uniform(.3, 1, 70)
 def title(t):
-    a = float(P.ss(.25, .55, t) * (1 - P.ss(2.35, 2.65, t)))
+    a = float(P.ss(.25, .55, t) * (1 - P.ss(P.TITLE_END, P.TITLE_END + .3, t)))
     if a <= 0: return None
     im = Image.new('L', (W, H)); d = ImageDraw.Draw(im); f1, f2 = (ImageFont.truetype('assets/Nunito.ttf', s) for s in (50, 92))
     for f in (f1, f2): f.set_variation_by_axes([800])
+    k = 930 / d.textlength(P.TITLE[1], font=f2)            # a long title shrinks to keep its side margins
+    if k < 1: f2 = ImageFont.truetype('assets/Nunito.ttf', int(92 * k)); f2.set_variation_by_axes([800])
     d.text((W / 2, 300), P.TITLE[0], font=f1, fill=255, anchor='mm'); d.text((W / 2, 385), P.TITLE[1], font=f2, fill=255, anchor='mm'); return im, a
 def one(a):
     src, dst = a; f = int(os.path.basename(src)[2:6]); t = f / P.FPS; im = Image.open(src).convert('RGB').resize((W, H), Image.LANCZOS); c = np.asarray(im, np.float32) / 255; lin = c ** 2.2
