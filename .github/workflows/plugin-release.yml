@@ -29,6 +29,7 @@ jobs:
           python3 scripts/validate_manifests.py
           python3 scripts/check_resolvable.py
           python3 scripts/run_resolver_eval.py
+          python3 -m pip install --only-binary=:all: PyYAML==6.0.3
           python3 -m unittest discover -s tests -p test_plugin_packages.py
           python3 -m unittest discover -s tests -p test_claude_package.py
           python3 -m unittest discover -s tests -p test_release_parity.py
