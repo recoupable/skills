@@ -7,6 +7,8 @@ import tempfile
 import unittest
 import zipfile
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 
 spec=importlib.util.spec_from_file_location('packages',Path(__file__).resolve().parents[1]/'scripts/build_plugin_packages.py')
@@ -14,6 +16,17 @@ packages=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(packages)
 
 class PackagesTest(unittest.TestCase):
+    def test_mcp_skill_descriptions(self):
+        # The API loads both audiences in strict mode before filtering by account.
+        for path in sorted((packages.ROOT / "skills").glob("*/SKILL.md")):
+            with self.subTest(skill=path.parent.name):
+                frontmatter, delimiter, _ = path.read_text(encoding="utf-8").partition("\n---\n")
+                self.assertTrue(delimiter, "Missing frontmatter delimiter")
+                description = yaml.safe_load(frontmatter)["description"]
+                self.assertIsInstance(description, str)
+                self.assertTrue(description)
+                self.assertLessEqual(len(description), 1024)
+
     def test_customer_recovery_examples_execute_from_foreign_working_directory(self):
         source_root = Path(__file__).resolve().parents[1]
         with tempfile.TemporaryDirectory() as directory:

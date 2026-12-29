@@ -357,9 +357,12 @@ read it. In ChatGPT, verify the same lookup through the existing Recoup Skills
 tool. Loading the example is a read-only check and requires no Slack post.
 Source code is public, so use shareable examples even in staff skills.
 
-To build locally after staging new files:
+Stage new files before building locally. The package tests use PyYAML to
+check the parsed description of each customer and staff skill against the
+MCP limit of 1,024 characters.
 
 ```bash
+python3 -m pip install --only-binary=:all: PyYAML==6.0.3
 python3 -m unittest discover -s tests -p test_plugin_packages.py
 python3 scripts/build_plugin_packages.py --version 2026.1008.1 --out /tmp/recoup-packages
 ```

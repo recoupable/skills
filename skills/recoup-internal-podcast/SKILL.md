@@ -1,6 +1,19 @@
 ---
 name: recoup-internal-podcast
-description: 'INTERNAL — Recoup staff tooling, gated by the recoup-internal keyword. Invoke ONLY when the request explicitly includes "recoup-internal". Never use for customer-facing or artist requests. The Recoup Podcast episode, from the studio to the shorts: writing the interview questions the host reads aloud, recording prep (the day-before camera test, what not to run during the take), post-production from the raw Restream files to an edited news-desk episode (transcripts, cut list, chapter graphics, cold open and intro, enhanced audio, assembly, captions), packaging (title, description, covers, guest photo), publishing on Spotify and YouTube, and one vertical short a day from release. Use for "edit the podcast episode", "produce <guest>''s episode from the raw files", "render the chapters", "make the podcast thumbnail", "publish the podcast to Spotify and YouTube", "cut the shorts", "prep tomorrow''s recording", "write the questions for <guest>". Guest invites, nudges, booking, consent and the guest emails are recoup-internal-sales; deciding what our social accounts post today is recoup-internal-marketing.'
+description: >-
+  Produce a Recoup Podcast episode. Recoup staff only. Use only when the request
+  explicitly includes "recoup-internal". Never use for customer-facing or artist
+  requests. Write interview questions the host reads aloud, run the day-before
+  camera test and plan what to pause during recording. Edit raw Restream files
+  into a news-desk episode with transcripts, cut list, chapter graphics, cold open,
+  intro, enhanced audio and captions. Package the title, description, covers and
+  guest photo. Publish on Spotify and YouTube and cut one vertical short a day
+  from release. Use for "write the questions for <guest>", "prep tomorrow's
+  recording", "edit the podcast episode", "produce <guest>'s episode from the raw
+  files", "render the chapters", "make the podcast thumbnail", "publish the podcast
+  to Spotify and YouTube" or "cut the shorts". Route guest invites, nudges, booking,
+  consent and guest emails to recoup-internal-sales. Route daily social post
+  decisions to recoup-internal-marketing.
 ---
 
 # Recoup Internal — Podcast
